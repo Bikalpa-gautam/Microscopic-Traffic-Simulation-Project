@@ -56,7 +56,8 @@ P = dict(SEG_MIN=150.0,      # m, approach and exit segments are at least this l
          USE_SPILL=0, USE_EXT=1, USE_RAMP=1)   # rule A off (tested: it makes things worse)
 
 # Motorway exit links whose queue must not reach the A3 (rule D), with the number of signals downstream that
-# give them priority: the Brunau exit ramp is served by K662 and then K653, the Sihlhochstrasse by K17.
+# give them priority: the Brunau exit ramp by K662/K663/K661 and then K653/K652/K650 (depending on the branch), the
+# Sihlhochstrasse by K17.
 RAMPS = {"24150898": 2,      # A3 exit Brunau (489 m)
          "32278541": 1}      # Sihlhochstrasse (675 m), first link after the A3 split
 

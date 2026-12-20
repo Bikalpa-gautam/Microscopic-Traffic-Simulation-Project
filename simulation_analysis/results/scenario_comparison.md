@@ -1,11 +1,15 @@
 # Base case and scenarios: mean over 10 seeds (42, 7, 123, 2026, 99, 1, 2, 3, 4, 5)
 
 Built with `simulation_analysis/compare_scenarios.py table`. SUMO 1.27.0, full demand (18,269 vehicles), 05:45-09:00,
-indicators for 06:00-09:00. "better" = number of seeds in which the scenario is lower than S0.
+edge indicators for 06:00-09:00, trip indicators for all trips. Total delay = time loss inside the network + waiting
+before entering it (vehicles not entered by 09:00 count until 09:00). "better" = number of seeds in which the
+scenario is lower than S0.
 
 | Indicator | S0 base case | S1 tuned actuated | S2 TraCI | S1 vs S0 | S2 vs S0 | better S1 / S2 |
 |---|---:|---:|---:|---:|---:|---:|
-| Total delay (veh-h) | 1,710 | 1,226 | 1,497 | -28 % | -12 % | 8 / 9 |
+| Total delay (veh-h) | 1,713 | 1,313 | 1,500 | -23 % | -12 % | 8 / 9 |
+| Time loss inside the network (veh-h) | 1,709.5 | 1,225.5 | 1,496.8 | -28 % | -12 % | 8 / 9 |
+| Waiting before entering the network (veh-h) | 3.6 | 87.5 | 3.6 | +2303 % | -2 % | 5 / 4 |
 | Mean time loss per trip (s) | 337 | 245 | 295 | -27 % | -12 % | 8 / 9 |
 | 95th-percentile time loss (s) | 1,268 | 1,029 | 1,065 | -19 % | -16 % | 7 / 8 |
 | Mean stops per trip | 11.2 | 7.8 | 9.7 | -31 % | -14 % | 8 / 9 |
@@ -34,4 +38,4 @@ indicators for 06:00-09:00. "better" = number of seeds in which the scenario is 
 | Cars that braked hard at least once | 7,065 | 6,275 | 6,957 | -11 % | -2 % | 10 / 7 |
 | Speed spread between moving cars on the A3 corridor (km/h) | 11.2 | 8.4 | 9.4 | -25 % | -16 % | 8 / 7 |
 
-Total delay per seed (veh-h): seed 42: S0 1,489 / S1 964 / S2 1,504; seed 7: S0 1,821 / S1 919 / S2 1,495; seed 123: S0 1,810 / S1 853 / S2 1,714; seed 2026: S0 1,702 / S1 1,566 / S2 1,481; seed 99: S0 1,859 / S1 823 / S2 1,456; seed 1: S0 1,881 / S1 856 / S2 1,329; seed 2: S0 1,483 / S1 969 / S2 1,412; seed 3: S0 1,657 / S1 849 / S2 1,610; seed 4: S0 1,733 / S1 2,194 / S2 1,554; seed 5: S0 1,660 / S1 2,261 / S2 1,414.
+Total delay per seed (veh-h): seed 42: S0 1,492 / S1 967 / S2 1,507; seed 7: S0 1,824 / S1 922 / S2 1,498; seed 123: S0 1,813 / S1 857 / S2 1,717; seed 2026: S0 1,705 / S1 1,679 / S2 1,483; seed 99: S0 1,870 / S1 826 / S2 1,459; seed 1: S0 1,884 / S1 859 / S2 1,334; seed 2: S0 1,486 / S1 973 / S2 1,414; seed 3: S0 1,660 / S1 852 / S2 1,612; seed 4: S0 1,736 / S1 2,472 / S2 1,563; seed 5: S0 1,662 / S1 2,725 / S2 1,416.

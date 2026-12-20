@@ -30,7 +30,8 @@ All three scenarios use the same network, demand (18,269 vehicles, from UTD19 co
   weighted by 1.3.
 - `scenario_2_model`, **S2 adaptive with TraCI**: the base programs plus a TraCI controller in `RunSimulation.py`. It
   extends a green when that direction has more pressure, only ends a green when no car is in the dilemma zone, and
-  gives the Brunau ramp and the Sihlhochstrasse priority when their queue fills half of the link.
+  gives the Brunau ramp and the Sihlhochstrasse priority at the next signals downstream (K662/K663/K661, then
+  K653/K652/K650; K17 for the Sihlhochstrasse) when their queue fills half of the link.
 
 ## Running it
 
@@ -102,15 +103,19 @@ location-hours below 5).
 
 | | S0 | S1 | S2 |
 |---|---:|---:|---:|
-| Total delay (veh-h) | 1,710 | 1,226 (−28 %) | 1,497 (−12 %) |
+| Total delay (veh-h) | 1,713 | 1,313 (−23 %) | 1,500 (−12 %) |
+| of which waiting before entering the network (veh-h) | 3.6 | 87.5 | 3.6 |
 | Seeds better than S0 | | 8 of 10 | 9 of 10 |
 | Vehicles not in the network by 09:00, mean (worst seed) | 0.4 (4) | 153 (721) | 1.0 (9) |
 | Waiting on the A3 at the model entry (veh-h) | 27.5 | 50.9 | 3.7 |
 | Waiting on the Brunau exit ramp (veh-h) | 73.7 | 51.9 | 36.9 |
 
 S1 cuts the delay by 35 to 56 % in seven seeds, but in the other three (2026, 4 and 5) the network locks up and the
-queue spills back onto the A3. S2 saves less delay overall but keeps the queue off the motorway: the waiting on the
-A3 drops from 27.5 to 3.7 veh-h and is lower than in S0 in nine of ten seeds.
+queue spills back onto the A3. S2 saves less delay overall but keeps the queue mostly off the motorway: the waiting on
+the A3 drops from 27.5 to 3.7 veh-h and is lower than in S0 in nine of ten seeds.
+
+Total delay is the time loss inside the network plus the waiting of vehicles before they can enter it (up to 09:00
+for vehicles that never enter); `compare_scenarios.py` reports both parts separately.
 
 ## Repository layout
 

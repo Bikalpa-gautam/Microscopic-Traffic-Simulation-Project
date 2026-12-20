@@ -70,9 +70,10 @@ def run_one(sc, seed):
 def summarise(sc, seed):
     """all report indicators of one run"""
     d, name = OUT / SCEN[sc][0], f"{sc}_s{seed}"
-    tl, stops, out, by_o = [], [], 0, defaultdict(list)
+    tl, stops, out, by_o, before = [], [], 0, defaultdict(list), 0.0
     for _, el in ET.iterparse(xml_file(d / f"{name}_tripinfo.xml")):
         if el.tag == "tripinfo":
+            before += float(el.get("departDelay", 0) or 0)   # waiting before entering the network (until 09:00 if never entered)
             if float(el.get("depart")) < 0: out += 1
             else:
                 x = float(el.get("timeLoss")); tl.append(x); stops.append(int(el.get("waitingCount", 0)))
@@ -83,7 +84,8 @@ def summarise(sc, seed):
     for e in ET.parse(xml_file(d / f"{name}_ind_edges.xml")).getroot().iter("edge"): W[e.get("id")] += float(e.get("waitingTime", 0)) / 3600
     saf = json.loads((d / f"{name}_corridor.json").read_text(encoding="utf-8"))["safety"]
     r = {"scenario": sc, "seed": seed,
-         "Total delay (veh-h)": sum(tl) / 3600, "Mean time loss per trip (s)": st.mean(tl),
+         "Total delay (veh-h)": (sum(tl) + before) / 3600, "Time loss inside the network (veh-h)": sum(tl) / 3600,
+         "Waiting before entering the network (veh-h)": before / 3600, "Mean time loss per trip (s)": st.mean(tl),
          "95th-percentile time loss (s)": sorted(tl)[int(0.95 * len(tl))], "Mean stops per trip": st.mean(stops),
          "Completed or running trips": len(tl), "Vehicles not entered at 09:00": out,
          "Collisions": int(s.find("safety").get("collisions")), "Emergency braking events": int(s.find("safety").get("emergencyBraking"))}
@@ -145,7 +147,9 @@ def table():
     count_like = ("Vehicles", "Collisions", "Emergency", "Completed")
     md = [f"# Base case and scenarios: mean over {len(seeds)} seeds ({', '.join(map(str, seeds))})\n",
           "Built with `simulation_analysis/compare_scenarios.py table`. SUMO 1.27.0, full demand (18,269 vehicles), 05:45-09:00,",
-          "indicators for 06:00-09:00. \"better\" = number of seeds in which the scenario is lower than S0.\n",
+          "edge indicators for 06:00-09:00, trip indicators for all trips. Total delay = time loss inside the network + waiting",
+          "before entering it (vehicles not entered by 09:00 count until 09:00). \"better\" = number of seeds in which the",
+          "scenario is lower than S0.\n",
           "| Indicator | " + " | ".join(f"{sc} {SCEN[sc][1]}" for sc in SCEN) + " | S1 vs S0 | S2 vs S0 | better S1 / S2 |",
           "|---|" + "---:|" * (len(SCEN) + 3)]
     rows = []
