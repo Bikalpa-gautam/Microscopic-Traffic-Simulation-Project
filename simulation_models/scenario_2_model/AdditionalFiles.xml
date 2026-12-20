@@ -1,0 +1,1022 @@
+<?xml version='1.0' encoding='utf-8'?>
+<additional>
+    <!-- S2 adaptive signal control via TraCI: all additional elements in one file. Outputs go to simulation_output/scenario_2/. -->
+    <!-- 1. Edge counts at the UTD19 detector cross-sections (validation) -->
+    <edgeData id="utd19_observed_edges" begin="21600" end="32400" period="180" file="../../simulation_output/scenario_2/observed_edges.xml" edges="-1163570278#2 -331552995#2 -40861582#1 -464916844#0 -542740874#1 -5944809#1 -692614781#2 -821484879#1 11668420#0 1173240364#0 1299502115 1367076582#0 1507826992 180844712#7 188708015 207669531#0 207669539 207681377#0 24042836#0 24043173#0 24669166 24691259 24701208#2 27038302 30450855#0 30535162#0 31248358 377260491#0 38259359 38687028 39013712#0 464916844#0 554029745#0 608387917#0 70748294 70748324#0 817867131#0 818847696#8 818847701 860373106#0" />
+    <!-- 2. E1 loops at the UTD19 detector cross-sections (validation, one loop per lane) -->
+    <inductionLoop id="cs_01_0" lane="-1163570278#2_0" pos="0.5" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_02_0" lane="-1163570278#2_0" pos="22.3" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_03_0" lane="-331552995#2_0" pos="55.2" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_03_1" lane="-331552995#2_1" pos="55.2" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_04_0" lane="-464916844#0_0" pos="10.1" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_04_1" lane="-464916844#0_1" pos="10.1" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_05_1" lane="-542740874#1_1" pos="54.0" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_05_2" lane="-542740874#1_2" pos="54.0" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_06_0" lane="-692614781#2_0" pos="95.6" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_07_0" lane="-821484879#1_0" pos="6.4" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_07_1" lane="-821484879#1_1" pos="6.4" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_08_0" lane="-860373106#0_0" pos="69.9" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_09_0" lane="11668420#0_0" pos="39.7" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_09_1" lane="11668420#0_1" pos="39.7" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_10_0" lane="1173240364#0_0" pos="5.8" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_10_1" lane="1173240364#0_1" pos="5.8" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_11_0" lane="1299502115_0" pos="36.7" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_11_1" lane="1299502115_1" pos="36.7" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_11_2" lane="1299502115_2" pos="36.7" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_12_0" lane="1367076582#0_0" pos="10.6" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_13_0" lane="1507826992_0" pos="166.0" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_13_1" lane="1507826992_1" pos="166.0" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_14_0" lane="180844712#7_0" pos="76.8" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_15_0" lane="188708015_0" pos="10.5" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_15_1" lane="188708015_1" pos="10.5" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_15_2" lane="188708015_2" pos="10.5" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_16_0" lane="207669531#0_0" pos="63.7" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_16_1" lane="207669531#0_1" pos="63.7" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_16_2" lane="207669531#0_2" pos="63.7" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_17_0" lane="207669539_0" pos="7.2" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_17_1" lane="207669539_1" pos="7.2" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_18_0" lane="207681377#0_0" pos="32.1" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_18_1" lane="207681377#0_1" pos="32.1" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_19_0" lane="210731931#0_0" pos="187.3" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_19_1" lane="210731931#0_1" pos="187.3" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_20_0" lane="24042836#0_0" pos="3.7" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_20_1" lane="24042836#0_1" pos="3.7" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_20_2" lane="24042836#0_2" pos="3.7" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_21_0" lane="24669166_0" pos="39.0" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_22_0" lane="27038302_0" pos="51.7" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_22_1" lane="27038302_1" pos="51.7" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_23_0" lane="30450855#0_0" pos="19.4" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_23_1" lane="30450855#0_1" pos="19.4" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_24_0" lane="30535162#0_0" pos="39.7" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_25_0" lane="31248358_0" pos="28.8" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_25_1" lane="31248358_1" pos="28.8" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_26_0" lane="31248358_0" pos="50.3" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_26_1" lane="31248358_1" pos="50.3" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_27_1" lane="377260491#0_1" pos="28.6" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_27_2" lane="377260491#0_2" pos="28.6" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_27_3" lane="377260491#0_3" pos="28.6" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_28_0" lane="38259359_0" pos="6.4" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_28_1" lane="38259359_1" pos="6.4" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_29_0" lane="38687028_0" pos="9.0" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_29_1" lane="38687028_1" pos="9.0" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_29_2" lane="38687028_2" pos="9.0" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_30_0" lane="39013712#0_0" pos="124.3" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_30_1" lane="39013712#0_1" pos="124.3" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_30_2" lane="39013712#0_2" pos="124.3" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_31_0" lane="39013712#0_0" pos="154.3" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_31_1" lane="39013712#0_1" pos="154.3" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_31_2" lane="39013712#0_2" pos="154.3" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_32_0" lane="464916844#0_0" pos="0.5" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_33_0" lane="554029745#0_0" pos="2.4" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_34_0" lane="608387917#0_0" pos="53.4" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_34_1" lane="608387917#0_1" pos="53.4" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_35_0" lane="70748294_0" pos="81.7" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_35_1" lane="70748294_1" pos="81.7" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_35_2" lane="70748294_2" pos="81.7" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_36_0" lane="817867131#0_0" pos="23.6" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_36_1" lane="817867131#0_1" pos="23.6" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_37_0" lane="818847696#8_0" pos="5.8" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_38_0" lane="818847701_0" pos="42.3" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_38_1" lane="818847701_1" pos="42.3" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <inductionLoop id="cs_39_0" lane="860373106#0_0" pos="9.2" period="180" file="../../simulation_output/scenario_2/e1_crossings.xml"/>
+    <!-- 3. Outputs for the disaggregated indicators (waiting per edge, 5 min; per lane, 3 h) -->
+    
+    <edgeData id="ind_edges" period="300" begin="21600" end="32400" file="../../simulation_output/scenario_2/ind_edges.xml"/>
+    <laneData id="ind_lanes" period="10800" begin="21600" end="32400" file="../../simulation_output/scenario_2/ind_lanes.xml"/>
+    <!-- 4. Generated by RunSimulation.py (option write-additional): S2 programs and the supervisor's detectors.
+         Loaded BEFORE the base programs, so a plain `sumo -c` starts with the base programs (= base case S0). -->
+    <!-- BEGIN generated by RunSimulation.py (S2 programs, detectors; EXT=2.0, SEG_MIN=150.0, DET_IN=100.0, DET_OUT=30.0) -->
+    <tlLogic id="GS_1628127499" type="actuated" programID="S2" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="168" state="rrrGgGG" minDur="5" maxDur="168"/>
+        <phase duration="3" state="rrryyyy"/>
+        <phase duration="168" state="GGGrrrr" minDur="5" maxDur="168"/>
+        <phase duration="3" state="yyyrrrr"/>
+    </tlLogic>
+    <tlLogic id="GS_177014893" type="actuated" programID="S2" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="164" state="Grr" minDur="5" maxDur="164"/>
+        <phase duration="4" state="yrr"/>
+        <phase duration="164" state="rGG" minDur="5" maxDur="164"/>
+        <phase duration="4" state="ryy"/>
+    </tlLogic>
+    <tlLogic id="GS_261616156" type="actuated" programID="S2" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="164" state="GGrr" minDur="5" maxDur="164"/>
+        <phase duration="4" state="yyrr"/>
+        <phase duration="164" state="rrGG" minDur="5" maxDur="164"/>
+        <phase duration="4" state="rryy"/>
+    </tlLogic>
+    <tlLogic id="GS_268131746" type="actuated" programID="S2" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="152" state="GgrrGG" minDur="5" maxDur="152"/>
+        <phase duration="3" state="Ggrryy"/>
+        <phase duration="24" state="GGrrrr" minDur="5" maxDur="24"/>
+        <phase duration="3" state="yyrrrr"/>
+        <phase duration="148" state="rrGGGr" minDur="5" maxDur="148"/>
+        <phase duration="3" state="rryyGr"/>
+    </tlLogic>
+    <tlLogic id="GS_28851230" type="actuated" programID="S2" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="168" state="GGrrrGG" minDur="5" maxDur="168"/>
+        <phase duration="3" state="yyrrryy"/>
+        <phase duration="168" state="rrGGGrr" minDur="5" maxDur="168"/>
+        <phase duration="3" state="rryyyrr"/>
+    </tlLogic>
+    <tlLogic id="GS_34403108" type="actuated" programID="S2" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="132" state="rrrrGGrrrrrGGGg" minDur="5" maxDur="132"/>
+        <phase duration="3" state="rrrryyrrrrrGGGg"/>
+        <phase duration="24" state="rrrrrrrrrrrGGGG" minDur="5" maxDur="24"/>
+        <phase duration="3" state="rrrrrrrrrrryyyy"/>
+        <phase duration="132" state="GGGGrrGGgggrrrr" minDur="5" maxDur="132"/>
+        <phase duration="3" state="yyyyrrGGgggrrrr"/>
+        <phase duration="24" state="rrrrrrGGGGGrrrr" minDur="5" maxDur="24"/>
+        <phase duration="3" state="rrrrrryyyyyrrrr"/>
+    </tlLogic>
+    <tlLogic id="GS_cluster_260746808_469720" type="actuated" programID="S2" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="168" state="rrrGGGGG" minDur="5" maxDur="168"/>
+        <phase duration="3" state="rrryyyyy"/>
+        <phase duration="168" state="GGGrrrrr" minDur="5" maxDur="168"/>
+        <phase duration="3" state="yyyrrrrr"/>
+    </tlLogic>
+    <tlLogic id="GS_cluster_260747053_4366172" type="actuated" programID="S2" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="152" state="GGgGgrr" minDur="5" maxDur="152"/>
+        <phase duration="3" state="yygygrr"/>
+        <phase duration="24" state="rrGrGrr" minDur="5" maxDur="24"/>
+        <phase duration="3" state="rryryrr"/>
+        <phase duration="148" state="GrrrrGG" minDur="5" maxDur="148"/>
+        <phase duration="3" state="Grrrryy"/>
+    </tlLogic>
+    <tlLogic id="GS_cluster_4963456279_549319415" type="actuated" programID="S2" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="100" state="gggrrrrGGGrr" minDur="5" maxDur="100"/>
+        <phase duration="3" state="yyyrrrryyyrr"/>
+        <phase duration="2" state="rrrrrrrrrrrr"/>
+        <phase duration="108" state="rrrGGGgrrrrr" minDur="5" maxDur="108"/>
+        <phase duration="3" state="rrryyyyrrrrr"/>
+        <phase duration="108" state="GrGrrrrrrrGG" minDur="5" maxDur="108"/>
+        <phase duration="3" state="yryrrrrrrryy"/>
+    </tlLogic>
+    <tlLogic id="K18_update1" type="actuated" programID="S2" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="328" state="GGGGG" minDur="5" maxDur="328"/>
+        <phase duration="3" state="yyyyy"/>
+        <phase duration="5" state="rrrrr"/>
+    </tlLogic>
+    <tlLogic id="K638_update1" type="actuated" programID="S2" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="112" state="rGGGGGGGG" minDur="5" maxDur="112"/>
+        <phase duration="3" state="rGyGGGGGG"/>
+        <phase duration="112" state="GGrGGGGGG" minDur="5" maxDur="112"/>
+        <phase duration="3" state="yyryyyyyy"/>
+        <phase duration="27" state="rrrrrrrrr"/>
+    </tlLogic>
+    <tlLogic id="K656_update1" type="actuated" programID="S2" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="168" state="GGGGgGr" minDur="5" maxDur="168"/>
+        <phase duration="3" state="GyyyyGr"/>
+        <phase duration="168" state="GrrrrGG" minDur="5" maxDur="168"/>
+        <phase duration="3" state="GrrrrGy"/>
+    </tlLogic>
+    <tlLogic id="cluster_10862733156_12090791110_12090821547_2179283430_#5more" type="actuated" programID="S2" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="72" state="rrrrGGGGGGrrrrrrrrrrrr" minDur="5" maxDur="72"/>
+        <phase duration="3" state="rrrryyyyyyrrrrrrrrrrrr"/>
+        <phase duration="2" state="rrrrrrrrrrrrrrrrrrrrrr"/>
+        <phase duration="72" state="GGggrrrrrrrrrrrGGgrrrr" minDur="5" maxDur="72"/>
+        <phase duration="3" state="yyyyrrrrrrrrrrryyyrrrr"/>
+        <phase duration="2" state="rrrrrrrrrrrrrrrrrrrrrr"/>
+        <phase duration="72" state="GrrGGrrrrrrrrrrrrrGGGG" minDur="5" maxDur="72"/>
+        <phase duration="3" state="yrryyrrrrrrrrrrrrryyyy"/>
+        <phase duration="2" state="rrrrrrrrrrrrrrrrrrrrrr"/>
+        <phase duration="72" state="rrrrrrrrrrGGGGGrrrrrrr" minDur="5" maxDur="72"/>
+        <phase duration="3" state="rrrrrrrrrryyyyyrrrrrrr"/>
+    </tlLogic>
+    <tlLogic id="cluster_2172694513_260746748_48932973_5300709216_#1more" type="actuated" programID="S2" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="116" state="rrrrrGGGGGrrrr" minDur="5" maxDur="116"/>
+        <phase duration="3" state="rrrrryyyyyrrrr"/>
+        <phase duration="1" state="rrrrrrrrrrrrrr"/>
+        <phase duration="72" state="rrrrrrrrrrrGGG" minDur="5" maxDur="72"/>
+        <phase duration="3" state="rrrrrrrrrrrGGy"/>
+        <phase duration="4" state="rrrrrrrrrrrGGr" minDur="4" maxDur="4"/>
+        <phase duration="120" state="rrrrrrrrrrGGGr" minDur="5" maxDur="120"/>
+        <phase duration="3" state="rrrrrrrrrryyyr"/>
+        <phase duration="1" state="rrrrrrrrrrrrrr"/>
+    </tlLogic>
+    <tlLogic id="cluster_260746774_260746927_5728001583" type="actuated" programID="S2" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="168" state="rrrGGG" minDur="5" maxDur="168"/>
+        <phase duration="3" state="rrrGyy"/>
+        <phase duration="168" state="GGGGrr" minDur="5" maxDur="168"/>
+        <phase duration="3" state="yyyGrr"/>
+    </tlLogic>
+    <tlLogic id="joinedS_1782405713_38439821" type="actuated" programID="S2" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="108" state="GGrGGGGGrrgGgr" minDur="5" maxDur="108"/>
+        <phase duration="3" state="GGryyyyyrryyyr"/>
+        <phase duration="108" state="GGrrrrrrGGrrrG" minDur="5" maxDur="108"/>
+        <phase duration="3" state="yyrrrrrrGyrrry"/>
+        <phase duration="108" state="rrGrrGrrGrrrrr" minDur="5" maxDur="108"/>
+        <phase duration="3" state="rryrrGrryrrrrr"/>
+    </tlLogic>
+    <tlLogic id="joinedS_261617509_cluster_2179283407_2179283415_2179283419_2179283424_#3more" type="actuated" programID="S2" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="76" state="rrGGrrrrGGrrrrrrrGGGgg" minDur="5" maxDur="76"/>
+        <phase duration="3" state="rryyrrrryyrrrrrrryyyyy"/>
+        <phase duration="1" state="rrrrrrrrrrrrrrrrrrrrrr"/>
+        <phase duration="76" state="GGrrrrrGrrGGrrrrrrrrrG" minDur="5" maxDur="76"/>
+        <phase duration="3" state="yyrrrrryrryyrrrrrrrrry"/>
+        <phase duration="76" state="rrGGGGggrrrrrGGGgrrrrr" minDur="5" maxDur="76"/>
+        <phase duration="3" state="rryyGGyyrrrrryyyyrrrrr"/>
+        <phase duration="76" state="GGrrGGrrrrrrGrrrrrrrrr" minDur="5" maxDur="76"/>
+        <phase duration="3" state="yyrryyrrrrrryrrrrrrrrr"/>
+        <phase duration="1" state="rrrrrrrrrrrrrrrrrrrrrr"/>
+    </tlLogic>
+    <laneAreaDetector id="q_-10567850_0" lane="-10567850_0" pos="0" endPos="97.57" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-10567943#6_0" lane="-10567943#6_0" pos="0" endPos="157.46" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-10567987#2_0" lane="-10567987#2_0" pos="0" endPos="85.35" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-10567987#4_0" lane="-10567987#4_0" pos="0" endPos="7.98" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-1163570278#2_0" lane="-1163570278#2_0" pos="0" endPos="22.68" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-11668420#2_0" lane="-11668420#2_0" pos="0" endPos="105.75" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-11668420#2_1" lane="-11668420#2_1" pos="0" endPos="105.75" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-11668420#2_2" lane="-11668420#2_2" pos="0" endPos="105.75" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-1168931397#2_0" lane="-1168931397#2_0" pos="0" endPos="70.82" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-136129993_0" lane="-136129993_0" pos="0" endPos="32.42" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-136129995_0" lane="-136129995_0" pos="0" endPos="32.36" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-1366266067#1_0" lane="-1366266067#1_0" pos="0" endPos="62.94" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-1461589819#0_0" lane="-1461589819#0_0" pos="0" endPos="35.92" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-1461589819#1_0" lane="-1461589819#1_0" pos="0" endPos="16.71" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-1495857696_0" lane="-1495857696_0" pos="0" endPos="192.72" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-149868365#1_0" lane="-149868365#1_0" pos="0" endPos="40.25" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-1530815250_0" lane="-1530815250_0" pos="0" endPos="258.19" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-1536830290_0" lane="-1536830290_0" pos="0" endPos="37.02" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-167699644#1_0" lane="-167699644#1_0" pos="0" endPos="5.08" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-167699644#1_1" lane="-167699644#1_1" pos="0" endPos="5.08" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-208821528#1_0" lane="-208821528#1_0" pos="0" endPos="71.03" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-23860895#1_0" lane="-23860895#1_0" pos="0" endPos="4.75" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-24151010#3_0" lane="-24151010#3_0" pos="0" endPos="226.82" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-24234881#1_0" lane="-24234881#1_0" pos="0" endPos="43.15" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-24234881#1_1" lane="-24234881#1_1" pos="0" endPos="43.15" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-24234881#1_2" lane="-24234881#1_2" pos="0" endPos="43.15" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-24669328#10_0" lane="-24669328#10_0" pos="0" endPos="176.18" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-27038296_0" lane="-27038296_0" pos="0" endPos="0.10" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-27489473#2_0" lane="-27489473#2_0" pos="0" endPos="82.94" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-27489473#2_1" lane="-27489473#2_1" pos="0" endPos="82.94" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-27489475_0" lane="-27489475_0" pos="0" endPos="0.10" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-27489475_1" lane="-27489475_1" pos="0" endPos="0.10" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-27489475_2" lane="-27489475_2" pos="0" endPos="0.10" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-27582915#4_0" lane="-27582915#4_0" pos="0" endPos="142.07" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-27582915#4_1" lane="-27582915#4_1" pos="0" endPos="142.07" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-28128202#5_0" lane="-28128202#5_0" pos="0" endPos="93.57" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-28311586#2_0" lane="-28311586#2_0" pos="0" endPos="36.98" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-30450855#3_0" lane="-30450855#3_0" pos="0" endPos="47.06" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-30450855#3_1" lane="-30450855#3_1" pos="0" endPos="47.06" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-30535162#3_0" lane="-30535162#3_0" pos="0" endPos="67.13" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-331552995#2_0" lane="-331552995#2_0" pos="0" endPos="56.75" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-331552995#2_1" lane="-331552995#2_1" pos="0" endPos="56.75" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-331552995#3_0" lane="-331552995#3_0" pos="0" endPos="12.80" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-331552995#3_1" lane="-331552995#3_1" pos="0" endPos="12.80" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-33755150_0" lane="-33755150_0" pos="0" endPos="31.38" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-38209973_0" lane="-38209973_0" pos="0" endPos="62.20" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-38327024#3_0" lane="-38327024#3_0" pos="0" endPos="113.02" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-40861582#1_0" lane="-40861582#1_0" pos="0" endPos="78.69" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-435252807#2_0" lane="-435252807#2_0" pos="0" endPos="74.14" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-435422074#4_0" lane="-435422074#4_0" pos="0" endPos="0.10" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-4440330#2_0" lane="-4440330#2_0" pos="0" endPos="27.63" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-464916844#0_0" lane="-464916844#0_0" pos="0" endPos="19.89" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-464916844#0_1" lane="-464916844#0_1" pos="0" endPos="19.89" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-464916844#1_0" lane="-464916844#1_0" pos="0" endPos="29.69" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-464916844#1_1" lane="-464916844#1_1" pos="0" endPos="29.69" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-5067587#14_0" lane="-5067587#14_0" pos="0" endPos="82.81" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-542740874#1_1" lane="-542740874#1_1" pos="0" endPos="65.96" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-542740874#1_2" lane="-542740874#1_2" pos="0" endPos="65.96" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-548701322#1_0" lane="-548701322#1_0" pos="0" endPos="221.07" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-548701322#1_1" lane="-548701322#1_1" pos="0" endPos="221.07" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-554029745#4_0" lane="-554029745#4_0" pos="0" endPos="28.08" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-5944809#1_0" lane="-5944809#1_0" pos="0" endPos="28.21" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-5944814#4_0" lane="-5944814#4_0" pos="0" endPos="129.39" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-5944815#3_0" lane="-5944815#3_0" pos="0" endPos="60.79" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-603025657#2_0" lane="-603025657#2_0" pos="0" endPos="16.75" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-603025658#3_0" lane="-603025658#3_0" pos="0" endPos="27.00" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-603025658#3_1" lane="-603025658#3_1" pos="0" endPos="27.00" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-604653795#0_0" lane="-604653795#0_0" pos="0" endPos="68.42" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-606768155#2_0" lane="-606768155#2_0" pos="0" endPos="61.96" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-608662044#1_0" lane="-608662044#1_0" pos="0" endPos="29.63" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-608662044#1_1" lane="-608662044#1_1" pos="0" endPos="29.63" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-61587992#4_0" lane="-61587992#4_0" pos="0" endPos="175.86" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-692614781#2_0" lane="-692614781#2_0" pos="0" endPos="113.20" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-692614781#5_0" lane="-692614781#5_0" pos="0" endPos="56.77" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-70748324#2_0" lane="-70748324#2_0" pos="0" endPos="27.40" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-70748324#2_1" lane="-70748324#2_1" pos="0" endPos="27.40" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-70748324#2_2" lane="-70748324#2_2" pos="0" endPos="27.40" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-775198843#3_0" lane="-775198843#3_0" pos="0" endPos="65.79" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-775198843#4_0" lane="-775198843#4_0" pos="0" endPos="50.78" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-821414822_0" lane="-821414822_0" pos="0" endPos="37.99" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-821484874#2_0" lane="-821484874#2_0" pos="0" endPos="34.18" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-821484879#1_0" lane="-821484879#1_0" pos="0" endPos="34.54" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-821484879#1_1" lane="-821484879#1_1" pos="0" endPos="34.54" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-824294692_0" lane="-824294692_0" pos="0" endPos="44.39" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-824294692_1" lane="-824294692_1" pos="0" endPos="44.39" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-827398327#14_0" lane="-827398327#14_0" pos="0" endPos="750.55" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-839695994_0" lane="-839695994_0" pos="0" endPos="43.92" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-842453938#1_0" lane="-842453938#1_0" pos="0" endPos="35.90" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-860373106#0_0" lane="-860373106#0_0" pos="0" endPos="71.45" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-860373106#1_0" lane="-860373106#1_0" pos="0" endPos="4.00" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-9938158#1_0" lane="-9938158#1_0" pos="0" endPos="25.19" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_-9938158#9_0" lane="-9938158#9_0" pos="0" endPos="117.26" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_10567850_0" lane="10567850_0" pos="0" endPos="97.57" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_10567987#0_0" lane="10567987#0_0" pos="0" endPos="84.68" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_10567987#3_0" lane="10567987#3_0" pos="0" endPos="8.22" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1059553010_0" lane="1059553010_0" pos="0" endPos="33.23" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1163547442#0_0" lane="1163547442#0_0" pos="0" endPos="35.54" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1163547442#0_1" lane="1163547442#0_1" pos="0" endPos="35.54" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1163566968#0_0" lane="1163566968#0_0" pos="0" endPos="62.73" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1163566968#0_1" lane="1163566968#0_1" pos="0" endPos="62.73" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1163570278#0_0" lane="1163570278#0_0" pos="0" endPos="22.84" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_11668362_0" lane="11668362_0" pos="0" endPos="42.55" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_11668362_1" lane="11668362_1" pos="0" endPos="42.55" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_11668420#0_0" lane="11668420#0_0" pos="0" endPos="105.52" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_11668420#0_1" lane="11668420#0_1" pos="0" endPos="105.52" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1168004167#0_0" lane="1168004167#0_0" pos="0" endPos="152.01" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1168931394#0_0" lane="1168931394#0_0" pos="0" endPos="8.82" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1168931397#0_0" lane="1168931397#0_0" pos="0" endPos="70.61" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1168931398#0_0" lane="1168931398#0_0" pos="0" endPos="3.74" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1173240356_0" lane="1173240356_0" pos="0" endPos="35.33" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1173240356_1" lane="1173240356_1" pos="0" endPos="35.33" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1173240364#0_0" lane="1173240364#0_0" pos="0" endPos="14.81" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1173240364#0_1" lane="1173240364#0_1" pos="0" endPos="14.81" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1195546943_0" lane="1195546943_0" pos="0" endPos="34.74" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_129523162#0_0" lane="129523162#0_0" pos="0" endPos="83.37" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1299502115_0" lane="1299502115_0" pos="0" endPos="37.92" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1299502115_1" lane="1299502115_1" pos="0" endPos="37.92" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1299502115_2" lane="1299502115_2" pos="0" endPos="37.92" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1299502116_0" lane="1299502116_0" pos="0" endPos="0.10" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1299502116_1" lane="1299502116_1" pos="0" endPos="0.10" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1304300499_0" lane="1304300499_0" pos="0" endPos="169.27" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1304300499_1" lane="1304300499_1" pos="0" endPos="169.27" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1305443695_0" lane="1305443695_0" pos="0" endPos="63.01" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1305443695_1" lane="1305443695_1" pos="0" endPos="63.01" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1305443700_0" lane="1305443700_0" pos="0" endPos="53.48" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1305443700_1" lane="1305443700_1" pos="0" endPos="53.48" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1364281503_0" lane="1364281503_0" pos="0" endPos="29.20" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1364281503_1" lane="1364281503_1" pos="0" endPos="29.20" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1364281503_2" lane="1364281503_2" pos="0" endPos="29.20" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1367076582#0_0" lane="1367076582#0_0" pos="0" endPos="10.97" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1421090666#1_0" lane="1421090666#1_0" pos="0" endPos="29.73" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1421090666#2_0" lane="1421090666#2_0" pos="0" endPos="35.20" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1421090666#3_0" lane="1421090666#3_0" pos="0" endPos="1.57" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1461589819#1_0" lane="1461589819#1_0" pos="0" endPos="16.71" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_14945449#0_0" lane="14945449#0_0" pos="0" endPos="35.07" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1495857701#1_0" lane="1495857701#1_0" pos="0" endPos="110.26" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1495857706_0" lane="1495857706_0" pos="0" endPos="105.97" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1495857706_1" lane="1495857706_1" pos="0" endPos="105.97" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_149868372#0_0" lane="149868372#0_0" pos="0" endPos="93.88" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1507826992_0" lane="1507826992_0" pos="0" endPos="194.47" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1507826992_1" lane="1507826992_1" pos="0" endPos="194.47" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_1530815256_0" lane="1530815256_0" pos="0" endPos="60.81" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_15675937#0_0" lane="15675937#0_0" pos="0" endPos="173.73" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_15675937#0_1" lane="15675937#0_1" pos="0" endPos="173.73" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_166808055#0_0" lane="166808055#0_0" pos="0" endPos="5.86" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_167699644#0_0" lane="167699644#0_0" pos="0" endPos="5.35" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_167699644#0_1" lane="167699644#0_1" pos="0" endPos="5.35" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_167699661#0_0" lane="167699661#0_0" pos="0" endPos="5.77" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_17051850#0_0" lane="17051850#0_0" pos="0" endPos="6.36" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_17051850#0_1" lane="17051850#0_1" pos="0" endPos="6.36" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_17051850#1_0" lane="17051850#1_0" pos="0" endPos="56.01" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_17051850#1_1" lane="17051850#1_1" pos="0" endPos="56.01" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_17051927_0" lane="17051927_0" pos="0" endPos="48.57" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_179097890#0_1" lane="179097890#0_1" pos="0" endPos="0.10" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_180844712#3_0" lane="180844712#3_0" pos="0" endPos="51.90" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_180844712#7_0" lane="180844712#7_0" pos="0" endPos="79.40" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_188708013#0_0" lane="188708013#0_0" pos="0" endPos="42.40" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_188708013#0_1" lane="188708013#0_1" pos="0" endPos="42.40" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_188708013#1_0" lane="188708013#1_0" pos="0" endPos="113.57" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_188708013#1_1" lane="188708013#1_1" pos="0" endPos="113.57" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_188708015_0" lane="188708015_0" pos="0" endPos="10.87" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_188708015_1" lane="188708015_1" pos="0" endPos="10.87" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_188708015_2" lane="188708015_2" pos="0" endPos="10.87" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_189483994_0" lane="189483994_0" pos="0" endPos="262.77" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_189484004#0_0" lane="189484004#0_0" pos="0" endPos="37.85" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_189484004#0_1" lane="189484004#0_1" pos="0" endPos="37.85" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_194900947#0_0" lane="194900947#0_0" pos="0" endPos="94.56" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_207669524#0_0" lane="207669524#0_0" pos="0" endPos="13.55" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_207669524#0_1" lane="207669524#0_1" pos="0" endPos="13.55" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_207669528#0_0" lane="207669528#0_0" pos="0" endPos="75.26" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_207669531#0_0" lane="207669531#0_0" pos="0" endPos="114.20" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_207669531#0_1" lane="207669531#0_1" pos="0" endPos="114.20" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_207669531#0_2" lane="207669531#0_2" pos="0" endPos="114.20" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_207669537_0" lane="207669537_0" pos="0" endPos="44.04" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_207669537_1" lane="207669537_1" pos="0" endPos="44.04" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_207669539_0" lane="207669539_0" pos="0" endPos="116.98" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_207669539_1" lane="207669539_1" pos="0" endPos="116.98" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_207681377#0_0" lane="207681377#0_0" pos="0" endPos="58.13" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_207681377#0_1" lane="207681377#0_1" pos="0" endPos="58.13" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_214071214#0_0" lane="214071214#0_0" pos="0" endPos="257.98" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_23548485_0" lane="23548485_0" pos="0" endPos="11.40" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_23860895#0_0" lane="23860895#0_0" pos="0" endPos="305.19" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_24042836#0_0" lane="24042836#0_0" pos="0" endPos="17.87" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_24042836#0_1" lane="24042836#0_1" pos="0" endPos="17.87" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_24042836#0_2" lane="24042836#0_2" pos="0" endPos="17.87" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_24043173#0_0" lane="24043173#0_0" pos="0" endPos="37.66" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_24043178#0_0" lane="24043178#0_0" pos="0" endPos="35.96" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_24043178#0_1" lane="24043178#0_1" pos="0" endPos="35.96" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_24043178#0_2" lane="24043178#0_2" pos="0" endPos="35.96" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_24043220_0" lane="24043220_0" pos="0" endPos="74.32" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_24043220_1" lane="24043220_1" pos="0" endPos="74.32" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_24150702#0_0" lane="24150702#0_0" pos="0" endPos="11.62" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_24150702#0_1" lane="24150702#0_1" pos="0" endPos="11.62" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_24150702#3_0" lane="24150702#3_0" pos="0" endPos="40.34" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_24150702#3_1" lane="24150702#3_1" pos="0" endPos="40.34" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_24150727_0" lane="24150727_0" pos="0" endPos="75.47" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_24150727_1" lane="24150727_1" pos="0" endPos="75.47" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_24150898_0" lane="24150898_0" pos="0" endPos="489.19" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_24150898_1" lane="24150898_1" pos="0" endPos="489.19" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_24669165_0" lane="24669165_0" pos="0" endPos="8.44" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_24669166_0" lane="24669166_0" pos="0" endPos="62.94" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_24669167#0_0" lane="24669167#0_0" pos="0" endPos="61.51" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_24691259.afterK638_0" lane="24691259.afterK638_0" pos="0" endPos="14.06" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_24691259.afterK638_1" lane="24691259.afterK638_1" pos="0" endPos="14.06" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_24691259_0" lane="24691259_0" pos="0" endPos="142.49" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_24691259_1" lane="24691259_1" pos="0" endPos="142.49" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_24701200#0_0" lane="24701200#0_0" pos="0" endPos="96.39" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_24701202#0_0" lane="24701202#0_0" pos="0" endPos="87.62" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_24701208#0_0" lane="24701208#0_0" pos="0" endPos="109.52" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_24701208#0_1" lane="24701208#0_1" pos="0" endPos="109.43" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_24701208#2_0" lane="24701208#2_0" pos="0" endPos="62.51" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_24701208#2_1" lane="24701208#2_1" pos="0" endPos="62.51" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_26524625#0_0" lane="26524625#0_0" pos="0" endPos="121.10" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_266894167#0_0" lane="266894167#0_0" pos="0" endPos="62.10" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_27038301_0" lane="27038301_0" pos="0" endPos="346.26" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_27038301_1" lane="27038301_1" pos="0" endPos="346.26" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_27038302_0" lane="27038302_0" pos="0" endPos="54.40" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_27038302_1" lane="27038302_1" pos="0" endPos="54.40" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_27038303_0" lane="27038303_0" pos="0" endPos="12.08" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_27038303_1" lane="27038303_1" pos="0" endPos="12.08" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_27489473#0_0" lane="27489473#0_0" pos="0" endPos="82.69" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_27489473#0_1" lane="27489473#0_1" pos="0" endPos="82.69" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_27489475_0" lane="27489475_0" pos="0" endPos="0.10" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_27489475_1" lane="27489475_1" pos="0" endPos="0.10" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_28128202#2_0" lane="28128202#2_0" pos="0" endPos="94.41" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_28311586#0_0" lane="28311586#0_0" pos="0" endPos="36.98" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_284105541_0" lane="284105541_0" pos="0" endPos="80.90" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_284105541_1" lane="284105541_1" pos="0" endPos="80.90" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_284105541_2" lane="284105541_2" pos="0" endPos="80.90" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_30450855#0_0" lane="30450855#0_0" pos="0" endPos="47.05" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_30450855#0_1" lane="30450855#0_1" pos="0" endPos="47.05" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_30535162#0_0" lane="30535162#0_0" pos="0" endPos="67.28" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_31248358_0" lane="31248358_0" pos="0" endPos="103.61" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_31248358_1" lane="31248358_1" pos="0" endPos="103.61" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_313461876#0_0" lane="313461876#0_0" pos="0" endPos="6.84" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_313461876#0_1" lane="313461876#0_1" pos="0" endPos="6.84" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_31559964_1" lane="31559964_1" pos="0" endPos="42.29" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_31559964_2" lane="31559964_2" pos="0" endPos="42.29" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_31901962#0_0" lane="31901962#0_0" pos="0" endPos="78.33" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_32391480#0_0" lane="32391480#0_0" pos="0" endPos="10.89" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_32391483#0_0" lane="32391483#0_0" pos="0" endPos="8.05" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_32391483#1_0" lane="32391483#1_0" pos="0" endPos="81.23" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_331552995#3_0" lane="331552995#3_0" pos="0" endPos="12.80" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_331552995#3_1" lane="331552995#3_1" pos="0" endPos="12.80" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_33755123#0_0" lane="33755123#0_0" pos="0" endPos="99.43" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_33755150_0" lane="33755150_0" pos="0" endPos="33.35" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_369337851_0" lane="369337851_0" pos="0" endPos="51.75" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_369337851_1" lane="369337851_1" pos="0" endPos="51.75" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_374428778_0" lane="374428778_0" pos="0" endPos="131.19" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_374428778_1" lane="374428778_1" pos="0" endPos="131.19" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_374430168_0" lane="374430168_0" pos="0" endPos="24.22" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_374430168_1" lane="374430168_1" pos="0" endPos="24.22" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_374433859_0" lane="374433859_0" pos="0" endPos="12.17" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_377260491#0_1" lane="377260491#0_1" pos="0" endPos="50.45" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_377260491#0_2" lane="377260491#0_2" pos="0" endPos="50.45" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_377260491#0_3" lane="377260491#0_3" pos="0" endPos="50.45" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_38152064#0_0" lane="38152064#0_0" pos="0" endPos="27.88" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_38209971#0_0" lane="38209971#0_0" pos="0" endPos="196.14" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_38209977_0" lane="38209977_0" pos="0" endPos="60.03" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_38209977_1" lane="38209977_1" pos="0" endPos="60.03" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_38209977_2" lane="38209977_2" pos="0" endPos="60.03" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_38259359_0" lane="38259359_0" pos="0" endPos="38.94" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_38259359_1" lane="38259359_1" pos="0" endPos="38.94" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_38327025#0_0" lane="38327025#0_0" pos="0" endPos="1.65" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_38327025#0_1" lane="38327025#0_1" pos="0" endPos="1.65" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_38327026#1_0" lane="38327026#1_0" pos="0" endPos="20.23" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_38327026#1_1" lane="38327026#1_1" pos="0" endPos="20.23" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_38687028_0" lane="38687028_0" pos="0" endPos="49.43" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_38687028_1" lane="38687028_1" pos="0" endPos="49.43" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_38687028_2" lane="38687028_2" pos="0" endPos="49.43" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_39013712#0_0" lane="39013712#0_0" pos="0" endPos="176.50" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_39013712#0_1" lane="39013712#0_1" pos="0" endPos="176.50" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_39013712#0_2" lane="39013712#0_2" pos="0" endPos="176.50" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_39013713_0" lane="39013713_0" pos="0" endPos="22.99" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_39013713_1" lane="39013713_1" pos="0" endPos="22.99" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_395173266_0" lane="395173266_0" pos="0" endPos="22.69" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_395173268#0_0" lane="395173268#0_0" pos="0" endPos="40.91" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_395173268#0_1" lane="395173268#0_1" pos="0" endPos="40.91" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_395173268#1_0" lane="395173268#1_0" pos="0" endPos="12.40" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_395173268#1_1" lane="395173268#1_1" pos="0" endPos="12.40" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_40861582#0_0" lane="40861582#0_0" pos="0" endPos="79.47" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_43250246#0_0" lane="43250246#0_0" pos="0" endPos="0.10" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_43523176#0_0" lane="43523176#0_0" pos="0" endPos="230.59" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_43523176#0_1" lane="43523176#0_1" pos="0" endPos="230.59" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_435252807#0_0" lane="435252807#0_0" pos="0" endPos="75.18" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_435422074#0_0" lane="435422074#0_0" pos="0" endPos="56.77" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_437752159#0_1" lane="437752159#0_1" pos="0" endPos="136.61" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_437752160_0" lane="437752160_0" pos="0" endPos="58.45" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_437752160_1" lane="437752160_1" pos="0" endPos="58.45" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_440012493_0" lane="440012493_0" pos="0" endPos="22.86" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_4440330#0_0" lane="4440330#0_0" pos="0" endPos="26.83" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_4572089#0_0" lane="4572089#0_0" pos="0" endPos="37.87" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_4572089#0_1" lane="4572089#0_1" pos="0" endPos="37.87" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_464916844#0_0" lane="464916844#0_0" pos="0" endPos="19.89" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_464916844#1_0" lane="464916844#1_0" pos="0" endPos="29.69" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_4708285_0" lane="4708285_0" pos="0" endPos="75.76" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_4708285_1" lane="4708285_1" pos="0" endPos="75.76" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_4730409#0_0" lane="4730409#0_0" pos="0" endPos="325.76" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_4730409#0_1" lane="4730409#0_1" pos="0" endPos="325.76" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_4730411#0_1" lane="4730411#0_1" pos="0" endPos="42.90" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_4730411#0_2" lane="4730411#0_2" pos="0" endPos="42.90" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_4730411#0_3" lane="4730411#0_3" pos="0" endPos="42.90" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_4730412#0_1" lane="4730412#0_1" pos="0" endPos="9.12" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_4730412#0_2" lane="4730412#0_2" pos="0" endPos="9.12" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_4730412#0_3" lane="4730412#0_3" pos="0" endPos="9.12" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_49152443#0_0" lane="49152443#0_0" pos="0" endPos="10.97" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_49152443#1_0" lane="49152443#1_0" pos="0" endPos="1.88" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_506653371#0_0" lane="506653371#0_0" pos="0" endPos="12.49" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_506653374#0_0" lane="506653374#0_0" pos="0" endPos="0.10" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_506653374#1_0" lane="506653374#1_0" pos="0" endPos="6.90" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_506653387#0_0" lane="506653387#0_0" pos="0" endPos="56.91" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_506653387#1_0" lane="506653387#1_0" pos="0" endPos="3.78" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_506653388#0_0" lane="506653388#0_0" pos="0" endPos="58.64" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_5067587#12_0" lane="5067587#12_0" pos="0" endPos="83.50" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_5067589_0" lane="5067589_0" pos="0" endPos="749.48" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_542740874#0_1" lane="542740874#0_1" pos="0" endPos="66.06" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_543888934#0_0" lane="543888934#0_0" pos="0" endPos="86.36" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_547889785_0" lane="547889785_0" pos="0" endPos="32.63" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_547889785_1" lane="547889785_1" pos="0" endPos="32.63" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_548701320_2" lane="548701320_2" pos="0" endPos="48.23" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_548701322#0_0" lane="548701322#0_0" pos="0" endPos="21.09" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_548701322#0_1" lane="548701322#0_1" pos="0" endPos="21.09" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_554029745#0_0" lane="554029745#0_0" pos="0" endPos="28.10" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_5944814#0_0" lane="5944814#0_0" pos="0" endPos="130.10" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_5944815#0_0" lane="5944815#0_0" pos="0" endPos="60.21" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_603025657#0_0" lane="603025657#0_0" pos="0" endPos="16.80" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_603025658#0_0" lane="603025658#0_0" pos="0" endPos="27.53" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_603349808#0_0" lane="603349808#0_0" pos="0" endPos="0.51" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_603349808#0_1" lane="603349808#0_1" pos="0" endPos="0.51" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_60447009#0_0" lane="60447009#0_0" pos="0" endPos="44.70" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_604653795#0_0" lane="604653795#0_0" pos="0" endPos="68.91" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_604653795#0_1" lane="604653795#0_1" pos="0" endPos="68.91" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_604653795#1_0" lane="604653795#1_0" pos="0" endPos="37.14" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_604653795#1_1" lane="604653795#1_1" pos="0" endPos="37.14" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_606768155#0_0" lane="606768155#0_0" pos="0" endPos="62.44" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_606768155#0_1" lane="606768155#0_1" pos="0" endPos="62.44" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_6068757_0" lane="6068757_0" pos="0" endPos="223.22" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_6068757_1" lane="6068757_1" pos="0" endPos="223.22" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_6068757_2" lane="6068757_2" pos="0" endPos="223.22" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_608387910#0_0" lane="608387910#0_0" pos="0" endPos="71.12" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_608387911_0" lane="608387911_0" pos="0" endPos="2.55" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_608387917#0_0" lane="608387917#0_0" pos="0" endPos="75.53" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_608387917#0_1" lane="608387917#0_1" pos="0" endPos="75.53" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_608662044#2_0" lane="608662044#2_0" pos="0" endPos="143.22" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_608662044#2_1" lane="608662044#2_1" pos="0" endPos="143.22" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_609220454#0_0" lane="609220454#0_0" pos="0" endPos="89.36" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_683490097#0_0" lane="683490097#0_0" pos="0" endPos="160.01" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_683490097#0_1" lane="683490097#0_1" pos="0" endPos="160.01" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_692614781#0_0" lane="692614781#0_0" pos="0" endPos="113.15" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_692614781#3_0" lane="692614781#3_0" pos="0" endPos="56.75" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_70732841#0_0" lane="70732841#0_0" pos="0" endPos="16.08" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_70732841#0_1" lane="70732841#0_1" pos="0" endPos="16.08" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_70732843#10_0" lane="70732843#10_0" pos="0" endPos="75.64" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_70732843#3_0" lane="70732843#3_0" pos="0" endPos="114.01" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_70748294_0" lane="70748294_0" pos="0" endPos="132.34" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_70748294_1" lane="70748294_1" pos="0" endPos="132.34" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_70748294_2" lane="70748294_2" pos="0" endPos="132.34" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_70748324#0_0" lane="70748324#0_0" pos="0" endPos="27.36" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_775198843#0_0" lane="775198843#0_0" pos="0" endPos="65.73" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_775198843#4_0" lane="775198843#4_0" pos="0" endPos="51.02" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_792703545#0_0" lane="792703545#0_0" pos="0" endPos="9.77" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_817867131#0_0" lane="817867131#0_0" pos="0" endPos="57.07" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_817867131#0_1" lane="817867131#0_1" pos="0" endPos="57.07" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_817867132#0_0" lane="817867132#0_0" pos="0" endPos="6.68" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_817867132#0_1" lane="817867132#0_1" pos="0" endPos="6.68" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_817867132#0_2" lane="817867132#0_2" pos="0" endPos="6.68" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_818847695#1_0" lane="818847695#1_0" pos="0" endPos="85.09" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_818847696#6_0" lane="818847696#6_0" pos="0" endPos="142.76" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_818847696#8_0" lane="818847696#8_0" pos="0" endPos="41.98" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_818847700#1_0" lane="818847700#1_0" pos="0" endPos="69.60" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_818847701_0" lane="818847701_0" pos="0" endPos="49.42" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_818847701_1" lane="818847701_1" pos="0" endPos="49.42" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_821414822_0" lane="821414822_0" pos="0" endPos="37.99" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_821414822_1" lane="821414822_1" pos="0" endPos="37.99" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_821484874#0_0" lane="821484874#0_0" pos="0" endPos="35.25" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_821484874#0_1" lane="821484874#0_1" pos="0" endPos="35.25" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_821484879#0_0" lane="821484879#0_0" pos="0" endPos="34.54" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_824294700_0" lane="824294700_0" pos="0" endPos="46.02" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_824504527#0_0" lane="824504527#0_0" pos="0" endPos="71.92" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_824585238#0_0" lane="824585238#0_0" pos="0" endPos="72.44" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_839695994_0" lane="839695994_0" pos="0" endPos="43.76" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_840189966#0_0" lane="840189966#0_0" pos="0" endPos="44.20" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_840189966#0_1" lane="840189966#0_1" pos="0" endPos="44.20" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_840189967#0_0" lane="840189967#0_0" pos="0" endPos="68.71" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_840189967#0_1" lane="840189967#0_1" pos="0" endPos="68.71" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_860373106#0_0" lane="860373106#0_0" pos="0" endPos="70.82" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_860373106#1_0" lane="860373106#1_0" pos="0" endPos="4.00" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_966373904_0" lane="966373904_0" pos="0" endPos="57.63" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_966373904_1" lane="966373904_1" pos="0" endPos="57.63" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_9938158#0_0" lane="9938158#0_0" pos="0" endPos="25.18" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_9938158#2_0" lane="9938158#2_0" pos="0" endPos="116.32" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_9938219#4_0" lane="9938219#4_0" pos="0" endPos="52.14" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_allmend_south_nb_0" lane="allmend_south_nb_0" pos="0" endPos="369.76" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="q_allmend_south_nb_1" lane="allmend_south_nb_1" pos="0" endPos="369.76" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_-10567943#6_0" lane="-10567943#6_0" pos="57.56" endPos="157.46" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_-1163570278#2_0" lane="-1163570278#2_0" pos="0.00" endPos="22.68" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_-11668420#2_0" lane="-11668420#2_0" pos="5.85" endPos="105.75" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_-11668420#2_1" lane="-11668420#2_1" pos="5.85" endPos="105.75" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_-11668420#2_2" lane="-11668420#2_2" pos="5.85" endPos="105.75" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_-1461589819#0_0" lane="-1461589819#0_0" pos="0.00" endPos="35.92" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_-167699644#1_0" lane="-167699644#1_0" pos="0.00" endPos="5.08" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_-167699644#1_1" lane="-167699644#1_1" pos="0.00" endPos="5.08" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_-24234881#1_0" lane="-24234881#1_0" pos="0.00" endPos="43.15" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_-24234881#1_1" lane="-24234881#1_1" pos="0.00" endPos="43.15" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_-24234881#1_2" lane="-24234881#1_2" pos="0.00" endPos="43.15" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_-28311586#2_0" lane="-28311586#2_0" pos="0.00" endPos="36.98" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_-38327024#3_0" lane="-38327024#3_0" pos="13.12" endPos="113.02" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_-435252807#2_0" lane="-435252807#2_0" pos="0.00" endPos="74.14" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_-4440330#2_0" lane="-4440330#2_0" pos="0.00" endPos="27.63" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_-5944815#3_0" lane="-5944815#3_0" pos="0.00" endPos="60.79" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_-603025657#2_0" lane="-603025657#2_0" pos="0.00" endPos="16.75" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_-603025658#3_0" lane="-603025658#3_0" pos="0.00" endPos="27.00" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_-603025658#3_1" lane="-603025658#3_1" pos="0.00" endPos="27.00" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_-608662044#1_0" lane="-608662044#1_0" pos="0.00" endPos="29.63" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_-608662044#1_1" lane="-608662044#1_1" pos="0.00" endPos="29.63" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_-70748324#2_0" lane="-70748324#2_0" pos="0.00" endPos="27.40" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_-70748324#2_1" lane="-70748324#2_1" pos="0.00" endPos="27.40" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_-70748324#2_2" lane="-70748324#2_2" pos="0.00" endPos="27.40" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_-821484879#1_0" lane="-821484879#1_0" pos="0.00" endPos="34.54" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_-821484879#1_1" lane="-821484879#1_1" pos="0.00" endPos="34.54" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_1163566968#0_0" lane="1163566968#0_0" pos="0.00" endPos="62.73" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_1163566968#0_1" lane="1163566968#0_1" pos="0.00" endPos="62.73" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_1168931394#0_0" lane="1168931394#0_0" pos="0.00" endPos="8.82" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_1168931397#0_0" lane="1168931397#0_0" pos="0.00" endPos="70.61" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_1173240356_0" lane="1173240356_0" pos="0.00" endPos="35.33" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_1173240356_1" lane="1173240356_1" pos="0.00" endPos="35.33" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_1173240364#0_0" lane="1173240364#0_0" pos="0.00" endPos="14.81" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_1173240364#0_1" lane="1173240364#0_1" pos="0.00" endPos="14.81" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_1305443695_0" lane="1305443695_0" pos="0.00" endPos="63.01" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_1305443695_1" lane="1305443695_1" pos="0.00" endPos="63.01" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_1421090666#3_0" lane="1421090666#3_0" pos="0.00" endPos="1.57" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_1495857701#1_0" lane="1495857701#1_0" pos="10.36" endPos="110.26" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_1495857706_0" lane="1495857706_0" pos="6.07" endPos="105.97" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_1495857706_1" lane="1495857706_1" pos="6.07" endPos="105.97" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_1507826992_0" lane="1507826992_0" pos="94.57" endPos="194.47" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_1507826992_1" lane="1507826992_1" pos="94.57" endPos="194.47" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_166808055#0_0" lane="166808055#0_0" pos="0.00" endPos="5.86" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_167699644#0_0" lane="167699644#0_0" pos="0.00" endPos="5.35" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_167699644#0_1" lane="167699644#0_1" pos="0.00" endPos="5.35" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_167699661#0_0" lane="167699661#0_0" pos="0.00" endPos="5.77" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_189484004#0_0" lane="189484004#0_0" pos="0.00" endPos="37.85" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_189484004#0_1" lane="189484004#0_1" pos="0.00" endPos="37.85" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_207669524#0_0" lane="207669524#0_0" pos="0.00" endPos="13.55" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_207669524#0_1" lane="207669524#0_1" pos="0.00" endPos="13.55" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_207681377#0_0" lane="207681377#0_0" pos="0.00" endPos="58.13" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_207681377#0_1" lane="207681377#0_1" pos="0.00" endPos="58.13" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_24042836#0_0" lane="24042836#0_0" pos="0.00" endPos="17.87" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_24042836#0_1" lane="24042836#0_1" pos="0.00" endPos="17.87" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_24042836#0_2" lane="24042836#0_2" pos="0.00" endPos="17.87" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_24043178#0_0" lane="24043178#0_0" pos="0.00" endPos="35.96" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_24043178#0_1" lane="24043178#0_1" pos="0.00" endPos="35.96" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_24043178#0_2" lane="24043178#0_2" pos="0.00" endPos="35.96" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_24150702#0_0" lane="24150702#0_0" pos="0.00" endPos="11.62" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_24150702#0_1" lane="24150702#0_1" pos="0.00" endPos="11.62" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_24669166_0" lane="24669166_0" pos="0.00" endPos="62.94" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_24691259_0" lane="24691259_0" pos="42.59" endPos="142.49" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_24691259_1" lane="24691259_1" pos="42.59" endPos="142.49" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_24701202#0_0" lane="24701202#0_0" pos="0.00" endPos="87.62" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_24701208#2_0" lane="24701208#2_0" pos="0.00" endPos="62.51" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_24701208#2_1" lane="24701208#2_1" pos="0.00" endPos="62.51" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_30450855#0_0" lane="30450855#0_0" pos="0.00" endPos="47.05" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_30450855#0_1" lane="30450855#0_1" pos="0.00" endPos="47.05" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_30535162#0_0" lane="30535162#0_0" pos="0.00" endPos="67.28" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_313461876#0_0" lane="313461876#0_0" pos="0.00" endPos="6.84" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_313461876#0_1" lane="313461876#0_1" pos="0.00" endPos="6.84" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_32391480#0_0" lane="32391480#0_0" pos="0.00" endPos="10.89" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_32391483#1_0" lane="32391483#1_0" pos="0.00" endPos="81.23" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_377260491#0_1" lane="377260491#0_1" pos="0.00" endPos="50.45" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_377260491#0_2" lane="377260491#0_2" pos="0.00" endPos="50.45" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_377260491#0_3" lane="377260491#0_3" pos="0.00" endPos="50.45" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_38152064#0_0" lane="38152064#0_0" pos="0.00" endPos="27.88" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_38209971#0_0" lane="38209971#0_0" pos="96.24" endPos="196.14" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_38327025#0_0" lane="38327025#0_0" pos="0.00" endPos="1.65" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_38327025#0_1" lane="38327025#0_1" pos="0.00" endPos="1.65" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_395173268#1_0" lane="395173268#1_0" pos="0.00" endPos="12.40" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_395173268#1_1" lane="395173268#1_1" pos="0.00" endPos="12.40" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_4572089#0_0" lane="4572089#0_0" pos="0.00" endPos="37.87" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_4572089#0_1" lane="4572089#0_1" pos="0.00" endPos="37.87" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_4730412#0_1" lane="4730412#0_1" pos="0.00" endPos="9.12" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_4730412#0_2" lane="4730412#0_2" pos="0.00" endPos="9.12" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_4730412#0_3" lane="4730412#0_3" pos="0.00" endPos="9.12" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_554029745#0_0" lane="554029745#0_0" pos="0.00" endPos="28.10" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_604653795#1_0" lane="604653795#1_0" pos="0.00" endPos="37.14" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_604653795#1_1" lane="604653795#1_1" pos="0.00" endPos="37.14" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_608387911_0" lane="608387911_0" pos="0.00" endPos="2.55" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_608387917#0_0" lane="608387917#0_0" pos="0.00" endPos="75.53" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_608387917#0_1" lane="608387917#0_1" pos="0.00" endPos="75.53" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_70732841#0_0" lane="70732841#0_0" pos="0.00" endPos="16.08" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_70732841#0_1" lane="70732841#0_1" pos="0.00" endPos="16.08" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_70732843#10_0" lane="70732843#10_0" pos="0.00" endPos="75.64" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_70748294_0" lane="70748294_0" pos="32.44" endPos="132.34" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_70748294_1" lane="70748294_1" pos="32.44" endPos="132.34" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_70748294_2" lane="70748294_2" pos="32.44" endPos="132.34" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_817867132#0_0" lane="817867132#0_0" pos="0.00" endPos="6.68" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_817867132#0_1" lane="817867132#0_1" pos="0.00" endPos="6.68" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_817867132#0_2" lane="817867132#0_2" pos="0.00" endPos="6.68" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_818847696#8_0" lane="818847696#8_0" pos="0.00" endPos="41.98" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_821484874#0_0" lane="821484874#0_0" pos="0.00" endPos="35.25" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_821484874#0_1" lane="821484874#0_1" pos="0.00" endPos="35.25" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_824294700_0" lane="824294700_0" pos="0.00" endPos="46.02" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_840189966#0_0" lane="840189966#0_0" pos="0.00" endPos="44.20" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_840189966#0_1" lane="840189966#0_1" pos="0.00" endPos="44.20" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_840189967#0_0" lane="840189967#0_0" pos="0.00" endPos="68.71" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="in_840189967#0_1" lane="840189967#0_1" pos="0.00" endPos="68.71" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_-1168931397#2_0|-1168931397#2_0" lane="-1168931397#2_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_-1366266067#1_0|-1366266067#1_0" lane="-1366266067#1_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_-1495857696_0|-1495857696_0" lane="-1495857696_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_-1536830290_0|-1536830290_0" lane="-1536830290_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_-167699644#1_0|-167699644#1_0" lane="-167699644#1_0" pos="0" endPos="5.13" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_-167699644#1_0|-30450855#3_0" lane="-30450855#3_0" pos="0" endPos="24.77" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_-167699644#1_1|-167699644#1_1" lane="-167699644#1_1" pos="0" endPos="5.13" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_-167699644#1_1|-30450855#3_1" lane="-30450855#3_1" pos="0" endPos="24.77" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_-30450855#3_0|-30450855#3_0" lane="-30450855#3_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_-30450855#3_1|-30450855#3_1" lane="-30450855#3_1" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_-30535162#3_0|-30535162#3_0" lane="-30535162#3_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_-38327024#3_0|-38327024#3_0" lane="-38327024#3_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_-554029745#4_0|-554029745#4_0" lane="-554029745#4_0" pos="0" endPos="28.13" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_-554029745#4_0|-1530815250_0" lane="-1530815250_0" pos="0" endPos="1.77" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_-821484874#2_0|-821484874#2_0" lane="-821484874#2_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_-824294692_0|-824294692_0" lane="-824294692_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_-824294692_1|-824294692_1" lane="-824294692_1" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_1163570278#0_0|1163570278#0_0" lane="1163570278#0_0" pos="0" endPos="22.89" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_1163570278#0_0|33755150_0" lane="33755150_0" pos="0" endPos="7.01" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_1163570278#0_0|40861582#0_0" lane="40861582#0_0" pos="0" endPos="7.01" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_11668362_0|11668362_0" lane="11668362_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_11668362_1|11668362_1" lane="11668362_1" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_11668420#0_0|11668420#0_0" lane="11668420#0_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_11668420#0_1|11668420#0_1" lane="11668420#0_1" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_1168004167#0_0|1168004167#0_0" lane="1168004167#0_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_1173240364#0_0|1173240364#0_0" lane="1173240364#0_0" pos="0" endPos="14.86" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_1173240364#0_0|284105541_1" lane="284105541_1" pos="0" endPos="15.04" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_1173240364#0_1|1173240364#0_1" lane="1173240364#0_1" pos="0" endPos="14.86" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_1173240364#0_1|284105541_2" lane="284105541_2" pos="0" endPos="15.04" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_1305443700_0|1305443700_0" lane="1305443700_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_1305443700_1|1305443700_1" lane="1305443700_1" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_1367076582#0_0|1367076582#0_0" lane="1367076582#0_0" pos="0" endPos="11.02" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_1367076582#0_0|15675937#0_0" lane="15675937#0_0" pos="0" endPos="18.88" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_1367076582#0_0|15675937#0_1" lane="15675937#0_1" pos="0" endPos="18.88" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_1421090666#1_0|1421090666#1_0" lane="1421090666#1_0" pos="0" endPos="29.78" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_1421090666#1_0|1421090666#2_0" lane="1421090666#2_0" pos="0" endPos="0.12" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_14945449#0_0|14945449#0_0" lane="14945449#0_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_1495857701#1_0|1495857701#1_0" lane="1495857701#1_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_1495857706_0|1495857706_0" lane="1495857706_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_1495857706_1|1495857706_1" lane="1495857706_1" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_1530815256_0|1530815256_0" lane="1530815256_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_167699644#0_0|167699644#0_0" lane="167699644#0_0" pos="0" endPos="5.40" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_167699644#0_0|603025658#0_0" lane="603025658#0_0" pos="0" endPos="24.50" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_167699644#0_1|167699644#0_1" lane="167699644#0_1" pos="0" endPos="5.40" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_167699644#0_1|603025657#0_0" lane="603025657#0_0" pos="0" endPos="16.85" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_167699644#0_1|603025658#0_0" lane="603025658#0_0" pos="0" endPos="24.50" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_17051850#0_0|17051850#0_0" lane="17051850#0_0" pos="0" endPos="6.41" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_17051850#0_0|17051850#1_0" lane="17051850#1_0" pos="0" endPos="23.49" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_17051850#0_1|17051850#0_1" lane="17051850#0_1" pos="0" endPos="6.41" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_17051850#0_1|17051850#1_1" lane="17051850#1_1" pos="0" endPos="23.49" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_179097890#0_1|179097890#0_1" lane="179097890#0_1" pos="0" endPos="0.15" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_179097890#0_1|31559964_1" lane="31559964_1" pos="0" endPos="29.75" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_179097890#0_1|31559964_2" lane="31559964_2" pos="0" endPos="29.75" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_188708015_0|188708015_0" lane="188708015_0" pos="0" endPos="10.92" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_188708015_0|4730411#0_1" lane="4730411#0_1" pos="0" endPos="18.98" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_188708015_1|188708015_1" lane="188708015_1" pos="0" endPos="10.92" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_188708015_1|4730411#0_2" lane="4730411#0_2" pos="0" endPos="18.98" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_188708015_2|188708015_2" lane="188708015_2" pos="0" endPos="10.92" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_188708015_2|4730411#0_3" lane="4730411#0_3" pos="0" endPos="18.98" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_207669528#0_0|207669528#0_0" lane="207669528#0_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_207669531#0_0|207669531#0_0" lane="207669531#0_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_207669531#0_1|207669531#0_1" lane="207669531#0_1" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_207669531#0_2|207669531#0_2" lane="207669531#0_2" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_207669537_0|207669537_0" lane="207669537_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_207669537_1|207669537_1" lane="207669537_1" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_24043173#0_0|24043173#0_0" lane="24043173#0_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_24150702#3_0|24150702#3_0" lane="24150702#3_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_24150702#3_1|24150702#3_1" lane="24150702#3_1" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_24691259.afterK638_0|24691259.afterK638_0" lane="24691259.afterK638_0" pos="0" endPos="14.11" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_24691259.afterK638_0|683490097#0_0" lane="683490097#0_0" pos="0" endPos="15.79" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_24691259.afterK638_1|24691259.afterK638_1" lane="24691259.afterK638_1" pos="0" endPos="14.11" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_24691259.afterK638_1|683490097#0_1" lane="683490097#0_1" pos="0" endPos="15.79" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_24701200#0_0|24701200#0_0" lane="24701200#0_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_28311586#0_0|28311586#0_0" lane="28311586#0_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_284105541_0|284105541_0" lane="284105541_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_284105541_1|284105541_1" lane="284105541_1" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_284105541_2|284105541_2" lane="284105541_2" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_31248358_0|31248358_0" lane="31248358_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_31248358_1|31248358_1" lane="31248358_1" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_313461876#0_0|313461876#0_0" lane="313461876#0_0" pos="0" endPos="6.89" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_313461876#0_0|38209977_1" lane="38209977_1" pos="0" endPos="23.01" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_313461876#0_1|313461876#0_1" lane="313461876#0_1" pos="0" endPos="6.89" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_313461876#0_1|38209977_2" lane="38209977_2" pos="0" endPos="23.01" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_31901962#0_0|31901962#0_0" lane="31901962#0_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_33755123#0_0|33755123#0_0" lane="33755123#0_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_374428778_0|374428778_0" lane="374428778_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_374428778_1|374428778_1" lane="374428778_1" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_38209977_0|38209977_0" lane="38209977_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_38209977_1|38209977_1" lane="38209977_1" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_38209977_2|38209977_2" lane="38209977_2" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_38259359_0|38259359_0" lane="38259359_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_38259359_1|38259359_1" lane="38259359_1" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_38687028_0|38687028_0" lane="38687028_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_38687028_1|38687028_1" lane="38687028_1" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_39013713_0|39013713_0" lane="39013713_0" pos="0" endPos="23.04" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_39013713_0|1173240356_0" lane="1173240356_0" pos="0" endPos="6.86" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_39013713_1|39013713_1" lane="39013713_1" pos="0" endPos="23.04" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_39013713_1|1173240356_1" lane="1173240356_1" pos="0" endPos="6.86" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_435252807#0_0|435252807#0_0" lane="435252807#0_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_4440330#0_0|4440330#0_0" lane="4440330#0_0" pos="0" endPos="26.88" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_4440330#0_0|860373106#0_0" lane="860373106#0_0" pos="0" endPos="3.02" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_506653387#0_0|506653387#0_0" lane="506653387#0_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_547889785_0|547889785_0" lane="547889785_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_547889785_1|547889785_1" lane="547889785_1" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_5944815#0_0|5944815#0_0" lane="5944815#0_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_603025657#0_0|603025657#0_0" lane="603025657#0_0" pos="0" endPos="16.85" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_603025657#0_0|692614781#0_0" lane="692614781#0_0" pos="0" endPos="13.05" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_603025658#0_0|603025658#0_0" lane="603025658#0_0" pos="0" endPos="27.58" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_603025658#0_0|542740874#0_1" lane="542740874#0_1" pos="0" endPos="2.32" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_603349808#0_0|603349808#0_0" lane="603349808#0_0" pos="0" endPos="0.56" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_603349808#0_0|70748294_0" lane="70748294_0" pos="0" endPos="29.34" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_603349808#0_1|603349808#0_1" lane="603349808#0_1" pos="0" endPos="0.56" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_603349808#0_1|70748294_1" lane="70748294_1" pos="0" endPos="29.34" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_603349808#0_1|70748294_2" lane="70748294_2" pos="0" endPos="29.34" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_609220454#0_0|609220454#0_0" lane="609220454#0_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_70748324#0_0|70748324#0_0" lane="70748324#0_0" pos="0" endPos="27.41" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_70748324#0_0|464916844#0_0" lane="464916844#0_0" pos="0" endPos="2.49" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_792703545#0_0|792703545#0_0" lane="792703545#0_0" pos="0" endPos="9.82" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_792703545#0_0|683490097#0_0" lane="683490097#0_0" pos="0" endPos="20.08" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_817867131#0_0|817867131#0_0" lane="817867131#0_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_817867131#0_1|817867131#0_1" lane="817867131#0_1" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="o_821484879#0_0|821484879#0_0" lane="821484879#0_0" pos="0" endPos="29.95" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="r_24150898_0" lane="24150898_0" pos="0" endPos="489.19" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="r_24150898_1" lane="24150898_1" pos="0" endPos="489.19" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="r_32278541_0" lane="32278541_0" pos="0" endPos="675.33" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="r_32278541_1" lane="32278541_1" pos="0" endPos="675.33" period="100000" file="NUL" friendlyPos="true"/>
+    <laneAreaDetector id="r_32278541_2" lane="32278541_2" pos="0" endPos="675.33" period="100000" file="NUL" friendlyPos="true"/>
+    <!-- END generated by RunSimulation.py -->
+    <!-- 5. Base-case programs (actuated, min 5 s, max 2 x fixed green, max-gap 3 s). Loaded last = active at start. -->
+    <tlLogic id="GS_1628127499" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="84" state="rrrGgGG" minDur="5" maxDur="84"/>
+        <phase duration="3" state="rrryyyy"/>
+        <phase duration="84" state="GGGrrrr" minDur="5" maxDur="84"/>
+        <phase duration="3" state="yyyrrrr"/>
+    </tlLogic>
+    <tlLogic id="GS_177014893" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="82" state="Grr" minDur="5" maxDur="82"/>
+        <phase duration="4" state="yrr"/>
+        <phase duration="82" state="rGG" minDur="5" maxDur="82"/>
+        <phase duration="4" state="ryy"/>
+    </tlLogic>
+    <tlLogic id="GS_261616156" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="82" state="GGrr" minDur="5" maxDur="82"/>
+        <phase duration="4" state="yyrr"/>
+        <phase duration="82" state="rrGG" minDur="5" maxDur="82"/>
+        <phase duration="4" state="rryy"/>
+    </tlLogic>
+    <tlLogic id="GS_268131746" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="76" state="GgrrGG" minDur="5" maxDur="76"/>
+        <phase duration="3" state="Ggrryy"/>
+        <phase duration="12" state="GGrrrr" minDur="5" maxDur="12"/>
+        <phase duration="3" state="yyrrrr"/>
+        <phase duration="74" state="rrGGGr" minDur="5" maxDur="74"/>
+        <phase duration="3" state="rryyGr"/>
+    </tlLogic>
+    <tlLogic id="GS_28851230" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="84" state="GGrrrGG" minDur="5" maxDur="84"/>
+        <phase duration="3" state="yyrrryy"/>
+        <phase duration="84" state="rrGGGrr" minDur="5" maxDur="84"/>
+        <phase duration="3" state="rryyyrr"/>
+    </tlLogic>
+    <tlLogic id="GS_34403108" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="66" state="rrrrGGrrrrrGGGg" minDur="5" maxDur="66"/>
+        <phase duration="3" state="rrrryyrrrrrGGGg"/>
+        <phase duration="12" state="rrrrrrrrrrrGGGG" minDur="5" maxDur="12"/>
+        <phase duration="3" state="rrrrrrrrrrryyyy"/>
+        <phase duration="66" state="GGGGrrGGgggrrrr" minDur="5" maxDur="66"/>
+        <phase duration="3" state="yyyyrrGGgggrrrr"/>
+        <phase duration="12" state="rrrrrrGGGGGrrrr" minDur="5" maxDur="12"/>
+        <phase duration="3" state="rrrrrryyyyyrrrr"/>
+    </tlLogic>
+    <tlLogic id="GS_cluster_260746808_469720" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="84" state="rrrGGGGG" minDur="5" maxDur="84"/>
+        <phase duration="3" state="rrryyyyy"/>
+        <phase duration="84" state="GGGrrrrr" minDur="5" maxDur="84"/>
+        <phase duration="3" state="yyyrrrrr"/>
+    </tlLogic>
+    <tlLogic id="GS_cluster_260747053_4366172" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="76" state="GGgGgrr" minDur="5" maxDur="76"/>
+        <phase duration="3" state="yygygrr"/>
+        <phase duration="12" state="rrGrGrr" minDur="5" maxDur="12"/>
+        <phase duration="3" state="rryryrr"/>
+        <phase duration="74" state="GrrrrGG" minDur="5" maxDur="74"/>
+        <phase duration="3" state="Grrrryy"/>
+    </tlLogic>
+    <tlLogic id="GS_cluster_4963456279_549319415" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="50" state="gggrrrrGGGrr" minDur="5" maxDur="50"/>
+        <phase duration="3" state="yyyrrrryyyrr"/>
+        <phase duration="2" state="rrrrrrrrrrrr"/>
+        <phase duration="54" state="rrrGGGgrrrrr" minDur="5" maxDur="54"/>
+        <phase duration="3" state="rrryyyyrrrrr"/>
+        <phase duration="54" state="GrGrrrrrrrGG" minDur="5" maxDur="54"/>
+        <phase duration="3" state="yryrrrrrrryy"/>
+    </tlLogic>
+    <tlLogic id="K18_update1" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="164" state="GGGGG" minDur="5" maxDur="164"/>
+        <phase duration="3" state="yyyyy"/>
+        <phase duration="5" state="rrrrr"/>
+    </tlLogic>
+    <tlLogic id="K638_update1" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="56" state="rGGGGGGGG" minDur="5" maxDur="56"/>
+        <phase duration="3" state="rGyGGGGGG"/>
+        <phase duration="56" state="GGrGGGGGG" minDur="5" maxDur="56"/>
+        <phase duration="3" state="yyryyyyyy"/>
+        <phase duration="27" state="rrrrrrrrr"/>
+    </tlLogic>
+    <tlLogic id="K656_update1" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="84" state="GGGGgGr" minDur="5" maxDur="84"/>
+        <phase duration="3" state="GyyyyGr"/>
+        <phase duration="84" state="GrrrrGG" minDur="5" maxDur="84"/>
+        <phase duration="3" state="GrrrrGy"/>
+    </tlLogic>
+    <tlLogic id="cluster_10862733156_12090791110_12090821547_2179283430_#5more" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="36" state="rrrrGGGGGGrrrrrrrrrrrr" minDur="5" maxDur="36"/>
+        <phase duration="3" state="rrrryyyyyyrrrrrrrrrrrr"/>
+        <phase duration="2" state="rrrrrrrrrrrrrrrrrrrrrr"/>
+        <phase duration="36" state="GGggrrrrrrrrrrrGGgrrrr" minDur="5" maxDur="36"/>
+        <phase duration="3" state="yyyyrrrrrrrrrrryyyrrrr"/>
+        <phase duration="2" state="rrrrrrrrrrrrrrrrrrrrrr"/>
+        <phase duration="36" state="GrrGGrrrrrrrrrrrrrGGGG" minDur="5" maxDur="36"/>
+        <phase duration="3" state="yrryyrrrrrrrrrrrrryyyy"/>
+        <phase duration="2" state="rrrrrrrrrrrrrrrrrrrrrr"/>
+        <phase duration="36" state="rrrrrrrrrrGGGGGrrrrrrr" minDur="5" maxDur="36"/>
+        <phase duration="3" state="rrrrrrrrrryyyyyrrrrrrr"/>
+    </tlLogic>
+    <tlLogic id="cluster_2172694513_260746748_48932973_5300709216_#1more" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="58" state="rrrrrGGGGGrrrr" minDur="5" maxDur="58"/>
+        <phase duration="3" state="rrrrryyyyyrrrr"/>
+        <phase duration="1" state="rrrrrrrrrrrrrr"/>
+        <phase duration="36" state="rrrrrrrrrrrGGG" minDur="5" maxDur="36"/>
+        <phase duration="3" state="rrrrrrrrrrrGGy"/>
+        <phase duration="4" state="rrrrrrrrrrrGGr" minDur="4" maxDur="4"/>
+        <phase duration="60" state="rrrrrrrrrrGGGr" minDur="5" maxDur="60"/>
+        <phase duration="3" state="rrrrrrrrrryyyr"/>
+        <phase duration="1" state="rrrrrrrrrrrrrr"/>
+    </tlLogic>
+    <tlLogic id="cluster_260746774_260746927_5728001583" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="84" state="rrrGGG" minDur="5" maxDur="84"/>
+        <phase duration="3" state="rrrGyy"/>
+        <phase duration="84" state="GGGGrr" minDur="5" maxDur="84"/>
+        <phase duration="3" state="yyyGrr"/>
+    </tlLogic>
+    <tlLogic id="joinedS_1782405713_38439821" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="54" state="GGrGGGGGrrgGgr" minDur="5" maxDur="54"/>
+        <phase duration="3" state="GGryyyyyrryyyr"/>
+        <phase duration="54" state="GGrrrrrrGGrrrG" minDur="5" maxDur="54"/>
+        <phase duration="3" state="yyrrrrrrGyrrry"/>
+        <phase duration="54" state="rrGrrGrrGrrrrr" minDur="5" maxDur="54"/>
+        <phase duration="3" state="rryrrGrryrrrrr"/>
+    </tlLogic>
+    <tlLogic id="joinedS_261617509_cluster_2179283407_2179283415_2179283419_2179283424_#3more" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="38" state="rrGGrrrrGGrrrrrrrGGGgg" minDur="5" maxDur="38"/>
+        <phase duration="3" state="rryyrrrryyrrrrrrryyyyy"/>
+        <phase duration="1" state="rrrrrrrrrrrrrrrrrrrrrr"/>
+        <phase duration="38" state="GGrrrrrGrrGGrrrrrrrrrG" minDur="5" maxDur="38"/>
+        <phase duration="3" state="yyrrrrryrryyrrrrrrrrry"/>
+        <phase duration="38" state="rrGGGGggrrrrrGGGgrrrrr" minDur="5" maxDur="38"/>
+        <phase duration="3" state="rryyGGyyrrrrryyyyrrrrr"/>
+        <phase duration="38" state="GGrrGGrrrrrrGrrrrrrrrr" minDur="5" maxDur="38"/>
+        <phase duration="3" state="yyrryyrrrrrryrrrrrrrrr"/>
+        <phase duration="1" state="rrrrrrrrrrrrrrrrrrrrrr"/>
+    </tlLogic>
+</additional>

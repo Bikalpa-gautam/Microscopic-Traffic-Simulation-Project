@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<configuration>
+    <!-- S0 base case: actuated signals (min 5 s, max 2 x fixed green, max-gap 3 s). Run: sumo -c Configuration.sumocfg (or sumo-gui). -->
+    <input>
+        <net-file value="Network.net.xml" />
+        <route-files value="Demand.xml" />
+        <additional-files value="AdditionalFiles.xml" />
+    </input>
+    <time>
+        <begin value="20700" />
+        <end value="32400" />
+        <step-length value="1" />
+    </time>
+    <random_number>
+        <seed value="42" />
+    </random_number>
+    <processing>
+        <time-to-teleport value="-1" />
+        <collision.action value="warn" />
+    </processing>
+    <output>
+        <tripinfo-output value="../../simulation_output/scenario_0/tripinfo.xml" />
+        <tripinfo-output.write-unfinished value="true" />
+        <summary-output value="../../simulation_output/scenario_0/summary.xml" />
+        <statistic-output value="../../simulation_output/scenario_0/statistics.xml" />
+    </output>
+    <report>
+        <no-step-log value="true" />
+        <duration-log.statistics value="true" />
+        <log value="../../simulation_output/scenario_0/sumo.log" />
+        <error-log value="../../simulation_output/scenario_0/warnings.log" />
+    </report>
+</configuration>

@@ -1,0 +1,237 @@
+<?xml version='1.0' encoding='utf-8'?>
+<additional>
+    <!-- S0 base case: all additional elements in one file. Outputs go to simulation_output/scenario_0/. -->
+    <!-- 1. Edge counts at the UTD19 detector cross-sections (validation) -->
+    <edgeData id="utd19_observed_edges" begin="21600" end="32400" period="180" file="../../simulation_output/scenario_0/observed_edges.xml" edges="-1163570278#2 -331552995#2 -40861582#1 -464916844#0 -542740874#1 -5944809#1 -692614781#2 -821484879#1 11668420#0 1173240364#0 1299502115 1367076582#0 1507826992 180844712#7 188708015 207669531#0 207669539 207681377#0 24042836#0 24043173#0 24669166 24691259 24701208#2 27038302 30450855#0 30535162#0 31248358 377260491#0 38259359 38687028 39013712#0 464916844#0 554029745#0 608387917#0 70748294 70748324#0 817867131#0 818847696#8 818847701 860373106#0" />
+    <!-- 2. E1 loops at the UTD19 detector cross-sections (validation, one loop per lane) -->
+    <inductionLoop id="cs_01_0" lane="-1163570278#2_0" pos="0.5" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_02_0" lane="-1163570278#2_0" pos="22.3" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_03_0" lane="-331552995#2_0" pos="55.2" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_03_1" lane="-331552995#2_1" pos="55.2" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_04_0" lane="-464916844#0_0" pos="10.1" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_04_1" lane="-464916844#0_1" pos="10.1" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_05_1" lane="-542740874#1_1" pos="54.0" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_05_2" lane="-542740874#1_2" pos="54.0" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_06_0" lane="-692614781#2_0" pos="95.6" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_07_0" lane="-821484879#1_0" pos="6.4" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_07_1" lane="-821484879#1_1" pos="6.4" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_08_0" lane="-860373106#0_0" pos="69.9" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_09_0" lane="11668420#0_0" pos="39.7" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_09_1" lane="11668420#0_1" pos="39.7" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_10_0" lane="1173240364#0_0" pos="5.8" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_10_1" lane="1173240364#0_1" pos="5.8" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_11_0" lane="1299502115_0" pos="36.7" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_11_1" lane="1299502115_1" pos="36.7" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_11_2" lane="1299502115_2" pos="36.7" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_12_0" lane="1367076582#0_0" pos="10.6" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_13_0" lane="1507826992_0" pos="166.0" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_13_1" lane="1507826992_1" pos="166.0" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_14_0" lane="180844712#7_0" pos="76.8" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_15_0" lane="188708015_0" pos="10.5" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_15_1" lane="188708015_1" pos="10.5" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_15_2" lane="188708015_2" pos="10.5" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_16_0" lane="207669531#0_0" pos="63.7" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_16_1" lane="207669531#0_1" pos="63.7" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_16_2" lane="207669531#0_2" pos="63.7" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_17_0" lane="207669539_0" pos="7.2" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_17_1" lane="207669539_1" pos="7.2" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_18_0" lane="207681377#0_0" pos="32.1" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_18_1" lane="207681377#0_1" pos="32.1" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_19_0" lane="210731931#0_0" pos="187.3" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_19_1" lane="210731931#0_1" pos="187.3" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_20_0" lane="24042836#0_0" pos="3.7" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_20_1" lane="24042836#0_1" pos="3.7" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_20_2" lane="24042836#0_2" pos="3.7" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_21_0" lane="24669166_0" pos="39.0" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_22_0" lane="27038302_0" pos="51.7" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_22_1" lane="27038302_1" pos="51.7" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_23_0" lane="30450855#0_0" pos="19.4" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_23_1" lane="30450855#0_1" pos="19.4" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_24_0" lane="30535162#0_0" pos="39.7" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_25_0" lane="31248358_0" pos="28.8" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_25_1" lane="31248358_1" pos="28.8" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_26_0" lane="31248358_0" pos="50.3" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_26_1" lane="31248358_1" pos="50.3" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_27_1" lane="377260491#0_1" pos="28.6" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_27_2" lane="377260491#0_2" pos="28.6" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_27_3" lane="377260491#0_3" pos="28.6" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_28_0" lane="38259359_0" pos="6.4" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_28_1" lane="38259359_1" pos="6.4" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_29_0" lane="38687028_0" pos="9.0" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_29_1" lane="38687028_1" pos="9.0" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_29_2" lane="38687028_2" pos="9.0" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_30_0" lane="39013712#0_0" pos="124.3" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_30_1" lane="39013712#0_1" pos="124.3" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_30_2" lane="39013712#0_2" pos="124.3" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_31_0" lane="39013712#0_0" pos="154.3" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_31_1" lane="39013712#0_1" pos="154.3" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_31_2" lane="39013712#0_2" pos="154.3" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_32_0" lane="464916844#0_0" pos="0.5" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_33_0" lane="554029745#0_0" pos="2.4" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_34_0" lane="608387917#0_0" pos="53.4" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_34_1" lane="608387917#0_1" pos="53.4" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_35_0" lane="70748294_0" pos="81.7" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_35_1" lane="70748294_1" pos="81.7" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_35_2" lane="70748294_2" pos="81.7" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_36_0" lane="817867131#0_0" pos="23.6" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_36_1" lane="817867131#0_1" pos="23.6" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_37_0" lane="818847696#8_0" pos="5.8" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_38_0" lane="818847701_0" pos="42.3" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_38_1" lane="818847701_1" pos="42.3" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <inductionLoop id="cs_39_0" lane="860373106#0_0" pos="9.2" period="180" file="../../simulation_output/scenario_0/e1_crossings.xml"/>
+    <!-- 3. Outputs for the disaggregated indicators (waiting per edge, 5 min; per lane, 3 h) -->
+    
+    <edgeData id="ind_edges" period="300" begin="21600" end="32400" file="../../simulation_output/scenario_0/ind_edges.xml"/>
+    <laneData id="ind_lanes" period="10800" begin="21600" end="32400" file="../../simulation_output/scenario_0/ind_lanes.xml"/>
+    <!-- 4. Base-case programs (actuated, min 5 s, max 2 x fixed green, max-gap 3 s). -->
+    <tlLogic id="GS_1628127499" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="84" state="rrrGgGG" minDur="5" maxDur="84"/>
+        <phase duration="3" state="rrryyyy"/>
+        <phase duration="84" state="GGGrrrr" minDur="5" maxDur="84"/>
+        <phase duration="3" state="yyyrrrr"/>
+    </tlLogic>
+    <tlLogic id="GS_177014893" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="82" state="Grr" minDur="5" maxDur="82"/>
+        <phase duration="4" state="yrr"/>
+        <phase duration="82" state="rGG" minDur="5" maxDur="82"/>
+        <phase duration="4" state="ryy"/>
+    </tlLogic>
+    <tlLogic id="GS_261616156" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="82" state="GGrr" minDur="5" maxDur="82"/>
+        <phase duration="4" state="yyrr"/>
+        <phase duration="82" state="rrGG" minDur="5" maxDur="82"/>
+        <phase duration="4" state="rryy"/>
+    </tlLogic>
+    <tlLogic id="GS_268131746" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="76" state="GgrrGG" minDur="5" maxDur="76"/>
+        <phase duration="3" state="Ggrryy"/>
+        <phase duration="12" state="GGrrrr" minDur="5" maxDur="12"/>
+        <phase duration="3" state="yyrrrr"/>
+        <phase duration="74" state="rrGGGr" minDur="5" maxDur="74"/>
+        <phase duration="3" state="rryyGr"/>
+    </tlLogic>
+    <tlLogic id="GS_28851230" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="84" state="GGrrrGG" minDur="5" maxDur="84"/>
+        <phase duration="3" state="yyrrryy"/>
+        <phase duration="84" state="rrGGGrr" minDur="5" maxDur="84"/>
+        <phase duration="3" state="rryyyrr"/>
+    </tlLogic>
+    <tlLogic id="GS_34403108" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="66" state="rrrrGGrrrrrGGGg" minDur="5" maxDur="66"/>
+        <phase duration="3" state="rrrryyrrrrrGGGg"/>
+        <phase duration="12" state="rrrrrrrrrrrGGGG" minDur="5" maxDur="12"/>
+        <phase duration="3" state="rrrrrrrrrrryyyy"/>
+        <phase duration="66" state="GGGGrrGGgggrrrr" minDur="5" maxDur="66"/>
+        <phase duration="3" state="yyyyrrGGgggrrrr"/>
+        <phase duration="12" state="rrrrrrGGGGGrrrr" minDur="5" maxDur="12"/>
+        <phase duration="3" state="rrrrrryyyyyrrrr"/>
+    </tlLogic>
+    <tlLogic id="GS_cluster_260746808_469720" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="84" state="rrrGGGGG" minDur="5" maxDur="84"/>
+        <phase duration="3" state="rrryyyyy"/>
+        <phase duration="84" state="GGGrrrrr" minDur="5" maxDur="84"/>
+        <phase duration="3" state="yyyrrrrr"/>
+    </tlLogic>
+    <tlLogic id="GS_cluster_260747053_4366172" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="76" state="GGgGgrr" minDur="5" maxDur="76"/>
+        <phase duration="3" state="yygygrr"/>
+        <phase duration="12" state="rrGrGrr" minDur="5" maxDur="12"/>
+        <phase duration="3" state="rryryrr"/>
+        <phase duration="74" state="GrrrrGG" minDur="5" maxDur="74"/>
+        <phase duration="3" state="Grrrryy"/>
+    </tlLogic>
+    <tlLogic id="GS_cluster_4963456279_549319415" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="50" state="gggrrrrGGGrr" minDur="5" maxDur="50"/>
+        <phase duration="3" state="yyyrrrryyyrr"/>
+        <phase duration="2" state="rrrrrrrrrrrr"/>
+        <phase duration="54" state="rrrGGGgrrrrr" minDur="5" maxDur="54"/>
+        <phase duration="3" state="rrryyyyrrrrr"/>
+        <phase duration="54" state="GrGrrrrrrrGG" minDur="5" maxDur="54"/>
+        <phase duration="3" state="yryrrrrrrryy"/>
+    </tlLogic>
+    <tlLogic id="K18_update1" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="164" state="GGGGG" minDur="5" maxDur="164"/>
+        <phase duration="3" state="yyyyy"/>
+        <phase duration="5" state="rrrrr"/>
+    </tlLogic>
+    <tlLogic id="K638_update1" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="56" state="rGGGGGGGG" minDur="5" maxDur="56"/>
+        <phase duration="3" state="rGyGGGGGG"/>
+        <phase duration="56" state="GGrGGGGGG" minDur="5" maxDur="56"/>
+        <phase duration="3" state="yyryyyyyy"/>
+        <phase duration="27" state="rrrrrrrrr"/>
+    </tlLogic>
+    <tlLogic id="K656_update1" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="84" state="GGGGgGr" minDur="5" maxDur="84"/>
+        <phase duration="3" state="GyyyyGr"/>
+        <phase duration="84" state="GrrrrGG" minDur="5" maxDur="84"/>
+        <phase duration="3" state="GrrrrGy"/>
+    </tlLogic>
+    <tlLogic id="cluster_10862733156_12090791110_12090821547_2179283430_#5more" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="36" state="rrrrGGGGGGrrrrrrrrrrrr" minDur="5" maxDur="36"/>
+        <phase duration="3" state="rrrryyyyyyrrrrrrrrrrrr"/>
+        <phase duration="2" state="rrrrrrrrrrrrrrrrrrrrrr"/>
+        <phase duration="36" state="GGggrrrrrrrrrrrGGgrrrr" minDur="5" maxDur="36"/>
+        <phase duration="3" state="yyyyrrrrrrrrrrryyyrrrr"/>
+        <phase duration="2" state="rrrrrrrrrrrrrrrrrrrrrr"/>
+        <phase duration="36" state="GrrGGrrrrrrrrrrrrrGGGG" minDur="5" maxDur="36"/>
+        <phase duration="3" state="yrryyrrrrrrrrrrrrryyyy"/>
+        <phase duration="2" state="rrrrrrrrrrrrrrrrrrrrrr"/>
+        <phase duration="36" state="rrrrrrrrrrGGGGGrrrrrrr" minDur="5" maxDur="36"/>
+        <phase duration="3" state="rrrrrrrrrryyyyyrrrrrrr"/>
+    </tlLogic>
+    <tlLogic id="cluster_2172694513_260746748_48932973_5300709216_#1more" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="58" state="rrrrrGGGGGrrrr" minDur="5" maxDur="58"/>
+        <phase duration="3" state="rrrrryyyyyrrrr"/>
+        <phase duration="1" state="rrrrrrrrrrrrrr"/>
+        <phase duration="36" state="rrrrrrrrrrrGGG" minDur="5" maxDur="36"/>
+        <phase duration="3" state="rrrrrrrrrrrGGy"/>
+        <phase duration="4" state="rrrrrrrrrrrGGr" minDur="4" maxDur="4"/>
+        <phase duration="60" state="rrrrrrrrrrGGGr" minDur="5" maxDur="60"/>
+        <phase duration="3" state="rrrrrrrrrryyyr"/>
+        <phase duration="1" state="rrrrrrrrrrrrrr"/>
+    </tlLogic>
+    <tlLogic id="cluster_260746774_260746927_5728001583" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="84" state="rrrGGG" minDur="5" maxDur="84"/>
+        <phase duration="3" state="rrrGyy"/>
+        <phase duration="84" state="GGGGrr" minDur="5" maxDur="84"/>
+        <phase duration="3" state="yyyGrr"/>
+    </tlLogic>
+    <tlLogic id="joinedS_1782405713_38439821" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="54" state="GGrGGGGGrrgGgr" minDur="5" maxDur="54"/>
+        <phase duration="3" state="GGryyyyyrryyyr"/>
+        <phase duration="54" state="GGrrrrrrGGrrrG" minDur="5" maxDur="54"/>
+        <phase duration="3" state="yyrrrrrrGyrrry"/>
+        <phase duration="54" state="rrGrrGrrGrrrrr" minDur="5" maxDur="54"/>
+        <phase duration="3" state="rryrrGrryrrrrr"/>
+    </tlLogic>
+    <tlLogic id="joinedS_261617509_cluster_2179283407_2179283415_2179283419_2179283424_#3more" type="actuated" programID="base_actuated" offset="0">
+        <param key="max-gap" value="3.0"/><param key="detector-gap" value="2.0"/><param key="show-detectors" value="false"/>
+        <phase duration="38" state="rrGGrrrrGGrrrrrrrGGGgg" minDur="5" maxDur="38"/>
+        <phase duration="3" state="rryyrrrryyrrrrrrryyyyy"/>
+        <phase duration="1" state="rrrrrrrrrrrrrrrrrrrrrr"/>
+        <phase duration="38" state="GGrrrrrGrrGGrrrrrrrrrG" minDur="5" maxDur="38"/>
+        <phase duration="3" state="yyrrrrryrryyrrrrrrrrry"/>
+        <phase duration="38" state="rrGGGGggrrrrrGGGgrrrrr" minDur="5" maxDur="38"/>
+        <phase duration="3" state="rryyGGyyrrrrryyyyrrrrr"/>
+        <phase duration="38" state="GGrrGGrrrrrrGrrrrrrrrr" minDur="5" maxDur="38"/>
+        <phase duration="3" state="yyrryyrrrrrryrrrrrrrrr"/>
+        <phase duration="1" state="rrrrrrrrrrrrrrrrrrrrrr"/>
+    </tlLogic>
+</additional>
