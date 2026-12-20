@@ -1,2 +1,12 @@
 __pycache__/
 .ipynb_checkpoints/
+# outputs of a plain `sumo -c` run (not used by the analysis)
+simulation_output/*/tripinfo.xml
+simulation_output/*/summary.xml
+simulation_output/*/statistics.xml
+simulation_output/*/sumo.log
+simulation_output/*/warnings.log
+simulation_output/*/ind_edges.xml
+simulation_output/*/ind_lanes.xml
+simulation_output/*/e1_crossings.xml
+simulation_output/*/observed_edges.xml
