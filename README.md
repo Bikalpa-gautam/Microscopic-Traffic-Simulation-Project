@@ -53,8 +53,8 @@ python simulation_models/scenario_2_model/RunSimulation.py --seed 7 --gui
 `RunSimulation.py` also takes `--set NAME=VALUE` to change a controller parameter (they are listed in `P` at the top
 of the script) and `--sumo "..."` to pass extra SUMO options.
 
-The simulation runs from 05:45 to 09:00 with a 1 s step. The first 15 minutes are a warm-up, and all results are
-for 06:00 to 09:00. Teleporting is switched off. The randomness comes from `sigma` and the speed factor of each car;
+The simulation runs from 05:45 to 09:00 with a 1 s step. The first 15 minutes are a warm-up. Edge results are for
+06:00 to 09:00; delay covers all trips from 05:45, including the waiting before a vehicle can enter the network. Teleporting is switched off. The randomness comes from `sigma` and the speed factor of each car;
 routes and departure times are fixed.
 
 To repeat the whole comparison (three scenarios, ten seeds each, about 20 minutes on two cores):
