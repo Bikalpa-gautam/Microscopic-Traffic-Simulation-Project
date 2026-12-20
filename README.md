@@ -28,7 +28,7 @@ All three scenarios use the same network, demand (18,269 vehicles, from UTD19 co
 - `scenario_1_model`, **S1 tuned actuated**: the same phases, but the minimum and maximum greens are designed per
   junction from the demand (Webster split on a 120 s cycle), with a max-gap of 2 s and the Sihlhochstrasse traffic
   weighted by 1.3.
-- `scenario_2_model`, **S2 adaptive with TraCI**: the base programs plus a supervisor in `RunSimulation.py`. It
+- `scenario_2_model`, **S2 adaptive with TraCI**: the base programs plus a TraCI controller in `RunSimulation.py`. It
   extends a green when that direction has more pressure, only ends a green when no car is in the dilemma zone, and
   gives the Brunau ramp and the Sihlhochstrasse priority when their queue fills half of the link.
 
@@ -134,7 +134,7 @@ simulation_analysis/
 ```
 
 `AdditionalFiles.xml` holds everything extra for a scenario: the counters at the UTD19 detector positions, the edge
-and lane outputs, the signal programs and, for S2, the detectors the supervisor uses.
+and lane outputs, the signal programs and, for S2, the detectors the TraCI controller uses.
 
 ## Data sources
 
